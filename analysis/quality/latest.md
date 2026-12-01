@@ -1,10 +1,10 @@
 # ETF technical screen prospective accuracy audit
 
 > **Not investment recommendations or a trading backtest.**
-- Latest locked US session: **2026-11-27**
+- Latest locked US session: **2026-11-30**
 - Verified universe coverage: **96.0%**
-- Preserved NYSE sessions: **28**
-- Recorded new candidate transitions: **95**
+- Preserved NYSE sessions: **29**
+- Recorded new candidate transitions: **100**
 - New locked baseline created on this execution: **True**
 - Audit status (data quality only): **OK**
 
@@ -12,9 +12,9 @@
 
 | Holding window | Signals | Observed | Awaiting maturity | Unverifiable | Beat SPY | Mean excess | Interpretation |
 |---|---:|---:|---:|---:|---:|---:|---|
-|5 NYSE sessions|95|76|18|1|42/76|-0.724pp|exploratory_only|
-|10 NYSE sessions|95|73|22|0|42/73|-0.831pp|exploratory_only|
-|20 NYSE sessions|95|27|68|0|17/27|+3.004pp|insufficient_observations|
+|5 NYSE sessions|100|76|23|1|42/76|-0.724pp|exploratory_only|
+|10 NYSE sessions|100|75|25|0|44/75|-0.766pp|exploratory_only|
+|20 NYSE sessions|100|42|58|0|30/42|+2.934pp|exploratory_only|
 
 ## Freshness and quality concerns
 
