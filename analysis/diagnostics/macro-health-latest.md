@@ -1,17 +1,17 @@
 # ETF 거시경제 자동 수집 품질 점검
 
-- 품질 상태: **OK**
-- 미국 시장 기준일: 2026-11-30
-- 점검 시각 UTC: 2026-12-01T11:59:28.098900+00:00
-- 거시 수집 생성 시각 UTC: 2026-12-01T11:59:28.015527+00:00
-- 기술 데이터 생성 시각 UTC: 2026-12-01T11:59:25.902749+00:00
-- 요청/수집/시차 기준 정상: **22 / 22 / 22**
+- 품질 상태: **WARN**
+- 미국 시장 기준일: 2026-12-02
+- 점검 시각 UTC: 2026-12-02T18:22:31.709935+00:00
+- 거시 수집 생성 시각 UTC: 2026-12-02T18:22:31.632055+00:00
+- 기술 데이터 생성 시각 UTC: 2026-12-02T18:22:29.242569+00:00
+- 요청/수집/시차 기준 정상: **22 / 18 / 18**
 
 ## 분야별 수집 상태
 
 | 분야 | 정상 | 요청 | 누락 또는 오래됨 |
 |---|---:|---:|---|
-| treasury | 4 | 4 | - |
+| treasury | 0 | 4 | T2Y, T10Y, T10Y_REAL, T10Y2Y |
 | inflation | 4 | 4 | - |
 | labor | 6 | 6 | - |
 | energy | 2 | 2 | - |
@@ -21,11 +21,17 @@
 
 ## 발견한 문제
 
-- 자동 품질 검사상 이상 없음. 시장이 안전하다는 의미는 아님.
+- Macro status is partial, not ok
+- Missing required series: T10Y, T10Y2Y, T10Y_REAL, T2Y
+- Source failures: 4
+- Critical market series not current: T2Y, T10Y, T10Y_REAL, T10Y2Y
 
 ## 원출처 오류
 
-- 없음
+- T2Y: RuntimeError: RuntimeError: HTTPError: HTTP Error 404: Not Found
+- T10Y: RuntimeError: RuntimeError: HTTPError: HTTP Error 404: Not Found
+- T10Y_REAL: RuntimeError: RuntimeError: HTTPError: HTTP Error 404: Not Found
+- T10Y2Y: RuntimeError: RuntimeError: HTTPError: HTTP Error 404: Not Found
 
 ## 사용 시 주의
 
