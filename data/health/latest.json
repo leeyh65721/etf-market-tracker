@@ -1,26 +1,26 @@
 {
-  "us_market_date": "2026-12-02",
-  "github_run_id": "46938887805",
-  "expected_latest_closed_nyse_session": "2026-12-01",
-  "generated_at_utc": "2026-12-02T18:24:06.092502+00:00",
+  "us_market_date": "2026-12-03",
+  "github_run_id": "47214657882",
+  "expected_latest_closed_nyse_session": "2026-12-03",
+  "generated_at_utc": "2026-12-03T22:14:18.756111+00:00",
   "status": "ERROR",
   "counts": {
-    "etf_verified": 338,
+    "etf_verified": 337,
     "etf_universe": 353,
-    "etf_fraction": 0.95751,
+    "etf_fraction": 0.95467,
     "base_macro_ok": 18,
     "base_macro_expected": 22,
-    "supplemental_ok": 6,
+    "supplemental_ok": 7,
     "supplemental_expected": 10,
     "manual_expected": 2,
-    "supplemental_missing_automatic": 1
+    "supplemental_missing_automatic": 0
   },
   "supplemental_statuses": {
     "CORE_PCE": "ok",
     "INITIAL_CLAIMS": "ok",
     "RETAIL_SALES": "ok",
     "NFCI": "stale",
-    "MFG_NEW_ORDERS": "stale",
+    "MFG_NEW_ORDERS": "ok",
     "DURABLE_NEW_ORDERS": "ok",
     "ISM_MANUFACTURING": "manual",
     "ISM_SERVICES": "manual",
@@ -37,17 +37,12 @@
     "ETF_SCAN": "success",
     "BASE_MACRO": "success",
     "EXTRA_MACRO": "success",
-    "SCREEN_AUDIT": "failure",
+    "SCREEN_AUDIT": "success",
     "MARKET_LINKS": "success",
     "INDUSTRY_EVIDENCE": "success",
     "JUDGMENT_ARCHIVE": "success"
   },
   "findings": [
-    {
-      "level": "ERROR",
-      "code": "STALE_ETF_SESSION",
-      "detail": "Latest closed NYSE session 2026-12-01, scanner shows 2026-12-02"
-    },
     {
       "level": "ERROR",
       "code": "BASE_MACRO_INCOMPLETE",
@@ -56,32 +51,12 @@
     {
       "level": "ERROR",
       "code": "BASE_MACRO_HEALTH_UNSAFE",
-      "detail": "Baseline macro health=WARN date=2026-12-02"
+      "detail": "Baseline macro health=WARN date=2026-12-03"
     },
     {
       "level": "KNOWN",
       "code": "NFCI_NOT_LIVE",
       "detail": "NFCI latest official CSV status=stale, requires permitted manual verification"
-    },
-    {
-      "level": "WARN",
-      "code": "EXTRA_UNAVAILABLE_MFG_NEW_ORDERS",
-      "detail": "Supplemental automatic metric MFG_NEW_ORDERS is stale; don't use as current"
-    },
-    {
-      "level": "ERROR",
-      "code": "STALE_SCREEN_AUDIT",
-      "detail": "data/quality/latest.json shows 2026-11-30 not 2026-12-02"
-    },
-    {
-      "level": "WARN",
-      "code": "LINKED_ETF_COVERAGE",
-      "detail": "Insufficient representative ETF same-session price pairs"
-    },
-    {
-      "level": "WARN",
-      "code": "LINKED_MACRO_ISSUES",
-      "detail": "1 macro-ETF link data issues"
     },
     {
       "level": "ERROR",
@@ -92,22 +67,9 @@
       "level": "ERROR",
       "code": "DECISIONS_INVALID_RECORD",
       "detail": "ETF research decision evidence contains invalid records"
-    },
-    {
-      "level": "ERROR",
-      "code": "STEP_SCREEN_AUDIT",
-      "detail": "GitHub Actions stage outcome=failure"
     }
   ],
-  "new_alert_codes": [
-    "STALE_ETF_SESSION",
-    "BASE_MACRO_INCOMPLETE",
-    "BASE_MACRO_HEALTH_UNSAFE",
-    "STALE_SCREEN_AUDIT",
-    "LINKED_ETF_COVERAGE",
-    "LINKED_MACRO_ISSUES",
-    "STEP_SCREEN_AUDIT"
-  ],
+  "new_alert_codes": [],
   "alert_summary": "new non-expected warning/error codes only; KNOWN values excluded",
   "not_a_market_signal": true,
   "guidance": "ERROR fails GitHub Actions after archival; WARN annotates success; KNOWN must still be reported separately."
