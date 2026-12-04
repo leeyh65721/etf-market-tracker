@@ -1,26 +1,16 @@
 {
-  "status": "WARN",
+  "status": "OK",
   "market_date": "2026-12-03",
-  "source_macro_status": "partial",
+  "source_macro_status": "ok",
   "requested": 22,
-  "retrieved": 18,
-  "current": 18,
-  "critical_missing": [
-    "T2Y",
-    "T10Y",
-    "T10Y_REAL",
-    "T10Y2Y"
-  ],
+  "retrieved": 22,
+  "current": 22,
+  "critical_missing": [],
   "categories": {
     "treasury": {
-      "ok": 0,
+      "ok": 4,
       "required": 4,
-      "missing_or_stale": [
-        "T2Y",
-        "T10Y",
-        "T10Y_REAL",
-        "T10Y2Y"
-      ]
+      "missing_or_stale": []
     },
     "inflation": {
       "ok": 4,
@@ -53,20 +43,10 @@
       "missing_or_stale": []
     }
   },
-  "messages": [
-    "Macro status is partial, not ok",
-    "Missing required series: T10Y, T10Y2Y, T10Y_REAL, T2Y",
-    "Source failures: 4",
-    "Critical market series not current: T2Y, T10Y, T10Y_REAL, T10Y2Y"
-  ],
-  "source_errors": {
-    "T2Y": "RuntimeError: RuntimeError: HTTPError: HTTP Error 404: Not Found",
-    "T10Y": "RuntimeError: RuntimeError: HTTPError: HTTP Error 404: Not Found",
-    "T10Y_REAL": "RuntimeError: RuntimeError: HTTPError: HTTP Error 404: Not Found",
-    "T10Y2Y": "RuntimeError: RuntimeError: HTTPError: HTTP Error 404: Not Found"
-  },
-  "macro_generated_at_utc": "2026-12-03T22:12:42.984577+00:00",
-  "technical_generated_at_utc": "2026-12-03T22:12:40.662016+00:00",
-  "checked_at_utc": "2026-12-03T22:12:43.071101+00:00",
+  "messages": [],
+  "source_errors": {},
+  "macro_generated_at_utc": "2026-12-04T11:37:23.953274+00:00",
+  "technical_generated_at_utc": "2026-12-04T11:37:21.646079+00:00",
+  "checked_at_utc": "2026-12-04T11:37:24.035413+00:00",
   "important_note": "Data collection health only; not a statement about market risk. Publication and revision lag still require verification."
 }
