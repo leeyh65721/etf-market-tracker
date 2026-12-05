@@ -1,6 +1,6 @@
 {
-  "market_date": "2026-12-03",
-  "generated_at_utc": "2026-12-04T11:37:23.953274+00:00",
+  "market_date": "2026-12-04",
+  "generated_at_utc": "2026-12-05T04:35:16.219979+00:00",
   "status": "ok",
   "requested_series_count": 22,
   "retrieved_series_count": 22,
@@ -8,7 +8,7 @@
   "source": "US Treasury, BLS, EIA, Cboe, ECB, and New York Fed official public sources",
   "credit_etf_proxies": {
     "status": "ok",
-    "asof": "2026-12-03",
+    "asof": "2026-12-04",
     "metric_type": "difference in ETF price returns, not yield spread/OAS",
     "caveats": [
       "ETF price returns exclude FX and may differ in duration, fees and distributions.",
@@ -19,14 +19,14 @@
       "HY_vs_treasury": {
         "credit_etf": "HYG",
         "treasury_etf": "IEF",
-        "5d_price_return_gap_pp": 1.566,
-        "21d_price_return_gap_pp": 0.001
+        "5d_price_return_gap_pp": 0.512,
+        "21d_price_return_gap_pp": -0.658
       },
       "IG_vs_treasury": {
         "credit_etf": "LQD",
         "treasury_etf": "IEF",
-        "5d_price_return_gap_pp": 0.548,
-        "21d_price_return_gap_pp": 0.122
+        "5d_price_return_gap_pp": 0.12,
+        "21d_price_return_gap_pp": -0.355
       }
     }
   },
@@ -145,14 +145,14 @@
       "frequency": "monthly",
       "unit": "%",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000",
-      "observation_date": "2026-10-01",
-      "value": 4.1,
-      "previous_date": "2026-09-01",
-      "previous_value": 4.2,
+      "observation_date": "2026-11-01",
+      "value": 4.0,
+      "previous_date": "2026-10-01",
+      "previous_value": 4.1,
       "change_previous": -0.1,
       "status": "ok",
-      "year_over_year_change_pct": -6.8182,
-      "year_over_year_reference_date": "2025-09-01"
+      "year_over_year_change_pct": -11.1111,
+      "year_over_year_reference_date": "2025-11-01"
     },
     {
       "series_id": "PAYROLLS",
@@ -160,14 +160,14 @@
       "frequency": "monthly",
       "unit": "thousand",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0000000001",
-      "observation_date": "2026-10-01",
-      "value": 159293.0,
-      "previous_date": "2026-09-01",
-      "previous_value": 159128.0,
-      "change_previous": 165.0,
+      "observation_date": "2026-11-01",
+      "value": 159209.0,
+      "previous_date": "2026-10-01",
+      "previous_value": 159215.0,
+      "change_previous": -6.0,
       "status": "ok",
-      "year_over_year_change_pct": 0.5587,
-      "year_over_year_reference_date": "2025-10-01"
+      "year_over_year_change_pct": 0.4796,
+      "year_over_year_reference_date": "2025-11-01"
     },
     {
       "series_id": "PPI_FD",
@@ -222,15 +222,15 @@
       "frequency": "daily",
       "unit": "index",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "observation_date": "2026-12-03",
-      "value": 18.46,
-      "previous_date": "2026-12-02",
-      "previous_value": 18.38,
-      "change_previous": 0.08,
+      "observation_date": "2026-12-04",
+      "value": 21.67,
+      "previous_date": "2026-12-03",
+      "previous_value": 18.46,
+      "change_previous": 3.21,
       "status": "ok",
-      "five_observation_reference_date": "2026-11-26",
-      "five_observation_change": -8.34,
-      "five_observation_pct": -31.1194
+      "five_observation_reference_date": "2026-11-27",
+      "five_observation_change": -2.14,
+      "five_observation_pct": -8.9878
     },
     {
       "series_id": "VVIX",
@@ -238,15 +238,15 @@
       "frequency": "daily",
       "unit": "index",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv",
-      "observation_date": "2026-12-03",
-      "value": 88.18,
-      "previous_date": "2026-12-02",
-      "previous_value": 86.95,
-      "change_previous": 1.23,
+      "observation_date": "2026-12-04",
+      "value": 101.44,
+      "previous_date": "2026-12-03",
+      "previous_value": 88.18,
+      "change_previous": 13.26,
       "status": "ok",
-      "five_observation_reference_date": "2026-11-25",
-      "five_observation_change": -27.2,
-      "five_observation_pct": -23.5743
+      "five_observation_reference_date": "2026-11-27",
+      "five_observation_change": -6.4,
+      "five_observation_pct": -5.9347
     },
     {
       "series_id": "USD_KRW_ECB",
@@ -254,15 +254,15 @@
       "frequency": "daily",
       "unit": "KRW/USD",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
-      "observation_date": "2026-12-03",
-      "value": 1321.5018,
-      "previous_date": "2026-12-02",
-      "previous_value": 1327.38578,
-      "change_previous": -5.88398,
+      "observation_date": "2026-12-04",
+      "value": 1319.85001,
+      "previous_date": "2026-12-03",
+      "previous_value": 1321.5018,
+      "change_previous": -1.65179,
       "status": "ok",
-      "five_observation_reference_date": "2026-11-26",
-      "five_observation_change": -23.14512,
-      "five_observation_pct": -1.7213
+      "five_observation_reference_date": "2026-11-27",
+      "five_observation_change": -15.05005,
+      "five_observation_pct": -1.1274
     },
     {
       "series_id": "EUR_USD_ECB",
@@ -270,15 +270,15 @@
       "frequency": "daily",
       "unit": "USD/EUR",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
-      "observation_date": "2026-12-03",
-      "value": 1.0827,
-      "previous_date": "2026-12-02",
-      "previous_value": 1.0856,
-      "change_previous": -0.0029,
+      "observation_date": "2026-12-04",
+      "value": 1.0801,
+      "previous_date": "2026-12-03",
+      "previous_value": 1.0827,
+      "change_previous": -0.0026,
       "status": "ok",
-      "five_observation_reference_date": "2026-11-26",
-      "five_observation_change": -0.0148,
-      "five_observation_pct": -1.3485
+      "five_observation_reference_date": "2026-11-27",
+      "five_observation_change": -0.0156,
+      "five_observation_pct": -1.4237
     },
     {
       "series_id": "EFFR",
@@ -286,13 +286,13 @@
       "frequency": "daily",
       "unit": "%",
       "source_url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/120.json",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-03",
       "value": 3.89,
-      "previous_date": "2026-12-01",
+      "previous_date": "2026-12-02",
       "previous_value": 3.89,
       "change_previous": 0.0,
       "status": "ok",
-      "five_observation_reference_date": "2026-11-24",
+      "five_observation_reference_date": "2026-11-25",
       "five_observation_change": 0.01,
       "five_observation_pct": 0.2577
     },
@@ -302,15 +302,15 @@
       "frequency": "daily",
       "unit": "%",
       "source_url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/120.json",
-      "observation_date": "2026-12-02",
-      "value": 3.99,
-      "previous_date": "2026-12-01",
-      "previous_value": 4.02,
-      "change_previous": -0.03,
+      "observation_date": "2026-12-03",
+      "value": 3.93,
+      "previous_date": "2026-12-02",
+      "previous_value": 3.99,
+      "change_previous": -0.06,
       "status": "ok",
-      "five_observation_reference_date": "2026-11-24",
-      "five_observation_change": 0.05,
-      "five_observation_pct": 1.269
+      "five_observation_reference_date": "2026-11-25",
+      "five_observation_change": -0.02,
+      "five_observation_pct": -0.5063
     },
     {
       "series_id": "JOLTS_OPENINGS",
@@ -333,14 +333,14 @@
       "frequency": "monthly",
       "unit": "%",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS11300000",
-      "observation_date": "2026-10-01",
-      "value": 61.9,
-      "previous_date": "2026-09-01",
-      "previous_value": 61.8,
-      "change_previous": 0.1,
+      "observation_date": "2026-11-01",
+      "value": 61.8,
+      "previous_date": "2026-10-01",
+      "previous_value": 61.9,
+      "change_previous": -0.1,
       "status": "ok",
-      "year_over_year_change_pct": -0.96,
-      "year_over_year_reference_date": "2025-09-01"
+      "year_over_year_change_pct": -1.12,
+      "year_over_year_reference_date": "2025-11-01"
     },
     {
       "series_id": "AVG_HOURLY_EARNINGS",
@@ -348,14 +348,14 @@
       "frequency": "monthly",
       "unit": "USD/hour",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0500000003",
-      "observation_date": "2026-10-01",
-      "value": 38.0,
-      "previous_date": "2026-09-01",
-      "previous_value": 37.86,
-      "change_previous": 0.14,
+      "observation_date": "2026-11-01",
+      "value": 38.1,
+      "previous_date": "2026-10-01",
+      "previous_value": 38.02,
+      "change_previous": 0.08,
       "status": "ok",
-      "year_over_year_change_pct": 3.1208,
-      "year_over_year_reference_date": "2025-10-01"
+      "year_over_year_change_pct": 2.973,
+      "year_over_year_reference_date": "2025-11-01"
     },
     {
       "series_id": "AVG_WEEKLY_HOURS",
@@ -363,14 +363,14 @@
       "frequency": "monthly",
       "unit": "hours",
       "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0500000002",
-      "observation_date": "2026-10-01",
+      "observation_date": "2026-11-01",
       "value": 34.4,
-      "previous_date": "2026-09-01",
+      "previous_date": "2026-10-01",
       "previous_value": 34.4,
       "change_previous": 0.0,
       "status": "ok",
-      "year_over_year_change_pct": 0.5848,
-      "year_over_year_reference_date": "2025-10-01"
+      "year_over_year_change_pct": 0.2915,
+      "year_over_year_reference_date": "2025-11-01"
     },
     {
       "series_id": "CPI_SHELTER",
@@ -396,22 +396,6 @@
       "period": "2026-11-25 to 2026-12-03",
       "conditional_interpretation": "상승은 기업 차입비용과 주식 할인율에 부담이 될 수 있으나 성장 기대로 움직였을 수도 있음",
       "independently_verify": "연준과 국채 실질금리·기대물가·입찰 및 증시를 재확인"
-    },
-    {
-      "indicator": "VIX",
-      "title": "VIX 단기 변동성 확대",
-      "evidence": "-8.34",
-      "period": "2026-11-26 to 2026-12-03",
-      "conditional_interpretation": "증시 옵션시장의 위험회피가 커질 수 있으나 단기 이벤트의 영향일 수도 있음",
-      "independently_verify": "신용시장과 시장 폭·증시 추세를 함께 확인"
-    },
-    {
-      "indicator": "USD_KRW_ECB",
-      "title": "원·달러 ECB 교차환율 변화",
-      "evidence": "-1.72",
-      "period": "2026-11-26 to 2026-12-03",
-      "conditional_interpretation": "달러 강세는 원화 기준 미국 ETF 평가액에는 긍정적일 수 있지만 환율 반전 위험도 증가",
-      "independently_verify": "서울 외환시장 USD/KRW 종가와 뉴욕 거래시각·교차환율 차이를 확인"
     },
     {
       "indicator": "WTI",
