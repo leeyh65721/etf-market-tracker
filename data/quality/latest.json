@@ -1,12 +1,12 @@
 {
-  "asof": "2026-12-08",
-  "locked_sessions": 33,
-  "signal_count": 114,
+  "asof": "2026-12-09",
+  "locked_sessions": 34,
+  "signal_count": 118,
   "summaries": {
     "5": {
-      "signals": 114,
+      "signals": 118,
       "observed": 83,
-      "pending": 14,
+      "pending": 18,
       "unverifiable": 17,
       "outperformed_spy_count": 48,
       "observed_outperformance_fraction": 0.57831,
@@ -15,25 +15,25 @@
       "assessment": "exploratory_only"
     },
     "10": {
-      "signals": 114,
-      "observed": 76,
-      "pending": 36,
+      "signals": 118,
+      "observed": 86,
+      "pending": 30,
       "unverifiable": 2,
-      "outperformed_spy_count": 45,
-      "observed_outperformance_fraction": 0.59211,
-      "mean_excess_pp": -0.73114,
-      "median_excess_pp": 1.29413,
+      "outperformed_spy_count": 49,
+      "observed_outperformance_fraction": 0.56977,
+      "mean_excess_pp": -0.68757,
+      "median_excess_pp": 0.69728,
       "assessment": "exploratory_only"
     },
     "20": {
-      "signals": 114,
-      "observed": 50,
-      "pending": 54,
+      "signals": 118,
+      "observed": 61,
+      "pending": 47,
       "unverifiable": 10,
-      "outperformed_spy_count": 33,
-      "observed_outperformance_fraction": 0.66,
-      "mean_excess_pp": 2.3988,
-      "median_excess_pp": 4.04992,
+      "outperformed_spy_count": 43,
+      "observed_outperformance_fraction": 0.70492,
+      "mean_excess_pp": 2.54793,
+      "median_excess_pp": 4.00454,
       "assessment": "exploratory_only"
     }
   },
@@ -2188,7 +2188,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": -4.11259,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": -0.75623,
+      "outperform_spy": false
     },
     {
       "signal_day": "2026-11-09",
@@ -2220,7 +2224,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 1.19875,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 4.55511,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-09",
@@ -2252,7 +2260,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 2.28058,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 5.63694,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-09",
@@ -2284,7 +2296,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 0.44983,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 3.80619,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-09",
@@ -2316,7 +2332,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": -3.14479,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 0.21157,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-09",
@@ -2348,7 +2368,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": -3.10188,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 0.25448,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-09",
@@ -2380,7 +2404,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 2.11959,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 5.47595,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-09",
@@ -2412,7 +2440,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 3.52122,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 6.87758,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-09",
@@ -2444,7 +2476,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 0.50052,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 3.85688,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-09",
@@ -2476,7 +2512,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 0.9888,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 4.34516,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-09",
@@ -2508,7 +2548,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-10",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": -2.13654,
+      "spy_price_return_pct": -3.35636,
+      "excess_vs_spy_pp": 1.21982,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-10",
@@ -2734,7 +2778,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": -0.86631,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": -1.69688,
+      "outperform_spy": false
     },
     {
       "signal_day": "2026-11-23",
@@ -2758,7 +2806,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 1.47308,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": 0.64251,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-23",
@@ -2782,7 +2834,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": -0.95137,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": -1.78194,
+      "outperform_spy": false
     },
     {
       "signal_day": "2026-11-23",
@@ -2806,7 +2862,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 0.41199,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": -0.41858,
+      "outperform_spy": false
     },
     {
       "signal_day": "2026-11-23",
@@ -2830,7 +2890,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 0.81853,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": -0.01204,
+      "outperform_spy": false
     },
     {
       "signal_day": "2026-11-23",
@@ -2854,7 +2918,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": -0.96159,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": -1.79216,
+      "outperform_spy": false
     },
     {
       "signal_day": "2026-11-23",
@@ -2878,7 +2946,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 1.58261,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": 0.75204,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-23",
@@ -2902,7 +2974,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 2.38942,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": 1.55885,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-23",
@@ -2926,7 +3002,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": 1.70272,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": 0.87215,
+      "outperform_spy": true
     },
     {
       "signal_day": "2026-11-23",
@@ -2950,7 +3030,11 @@
       "sessions_held": 10,
       "reference_entry_day": "2026-11-24",
       "reference_exit_day": "2026-12-09",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": -0.85797,
+      "spy_price_return_pct": 0.83057,
+      "excess_vs_spy_pp": -1.68854,
+      "outperform_spy": false
     },
     {
       "signal_day": "2026-11-23",
@@ -3611,14 +3695,110 @@
       "reference_entry_day": "2026-12-09",
       "reference_exit_day": "2027-01-08",
       "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "FIDU",
+      "sessions_held": 5,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2026-12-17",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "FIDU",
+      "sessions_held": 10,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2026-12-24",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "FIDU",
+      "sessions_held": 20,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2027-01-11",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "PAVE",
+      "sessions_held": 5,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2026-12-17",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "PAVE",
+      "sessions_held": 10,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2026-12-24",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "PAVE",
+      "sessions_held": 20,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2027-01-11",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "VIS",
+      "sessions_held": 5,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2026-12-17",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "VIS",
+      "sessions_held": 10,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2026-12-24",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "VIS",
+      "sessions_held": 20,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2027-01-11",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "XLI",
+      "sessions_held": 5,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2026-12-17",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "XLI",
+      "sessions_held": 10,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2026-12-24",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-09",
+      "ticker": "XLI",
+      "sessions_held": 20,
+      "reference_entry_day": "2026-12-10",
+      "reference_exit_day": "2027-01-11",
+      "result": "pending"
     }
   ],
-  "generated_at_utc": "2026-12-09T07:47:42.087902+00:00",
+  "generated_at_utc": "2026-12-10T11:24:40.958404+00:00",
   "new_daily_lock_created": true,
-  "locked_current_us_date": "2026-12-08",
-  "current_technical_candidate_entries": 1,
+  "locked_current_us_date": "2026-12-09",
+  "current_technical_candidate_entries": 4,
   "latest_verified_universe_fraction": 0.96034,
-  "last_expected_closed_us_session": "2026-12-08",
+  "last_expected_closed_us_session": "2026-12-09",
   "warnings": [],
   "status": "OK",
   "interpretation": "Audit of technical-screen transitions ONLY, not ChatGPT ETF buy/hold recommendations. Next-session-close to subsequent-close is an observation proxy, NOT a tradable fill. The Yahoo auto-adjusted closes in separate frozen downloads may be revised around distributions, splits and provider corrections. Do not claim total-return accuracy, causality, live execution, or strategy superiority. No fees, FX or slippage included. A prospective sample of 30+ observations is exploratory, not proof."
