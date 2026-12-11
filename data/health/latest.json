@@ -1,8 +1,8 @@
 {
-  "us_market_date": "2026-12-09",
-  "github_run_id": "48534758680",
-  "expected_latest_closed_nyse_session": "2026-12-09",
-  "generated_at_utc": "2026-12-10T11:26:58.425047+00:00",
+  "us_market_date": "2026-12-10",
+  "github_run_id": "48779862360",
+  "expected_latest_closed_nyse_session": "2026-12-10",
+  "generated_at_utc": "2026-12-11T12:13:44.877709+00:00",
   "status": "ERROR",
   "counts": {
     "etf_verified": 339,
@@ -10,14 +10,14 @@
     "etf_fraction": 0.96034,
     "base_macro_ok": 22,
     "base_macro_expected": 22,
-    "supplemental_ok": 7,
+    "supplemental_ok": 6,
     "supplemental_expected": 10,
     "manual_expected": 2,
-    "supplemental_missing_automatic": 0
+    "supplemental_missing_automatic": 1
   },
   "supplemental_statuses": {
     "CORE_PCE": "ok",
-    "INITIAL_CLAIMS": "ok",
+    "INITIAL_CLAIMS": "stale",
     "RETAIL_SALES": "ok",
     "NFCI": "stale",
     "MFG_NEW_ORDERS": "ok",
@@ -49,6 +49,11 @@
       "detail": "NFCI latest official CSV status=stale, requires permitted manual verification"
     },
     {
+      "level": "WARN",
+      "code": "EXTRA_UNAVAILABLE_INITIAL_CLAIMS",
+      "detail": "Supplemental automatic metric INITIAL_CLAIMS is stale; don't use as current"
+    },
+    {
       "level": "ERROR",
       "code": "MODULE_JUDGMENT_ARCHIVE_ERROR",
       "detail": "data/decisions/latest.json reports status ERROR"
@@ -59,7 +64,9 @@
       "detail": "ETF research decision evidence contains invalid records"
     }
   ],
-  "new_alert_codes": [],
+  "new_alert_codes": [
+    "EXTRA_UNAVAILABLE_INITIAL_CLAIMS"
+  ],
   "alert_summary": "new non-expected warning/error codes only; KNOWN values excluded",
   "not_a_market_signal": true,
   "guidance": "ERROR fails GitHub Actions after archival; WARN annotates success; KNOWN must still be reported separately."

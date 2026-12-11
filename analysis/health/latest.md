@@ -1,18 +1,19 @@
 # ETF 자동 수집 종합 품질 상태
 
 - 상태: **ERROR**
-- 미국 시장 기준일: 2026-12-09 (최신 마감일 2026-12-09)
+- 미국 시장 기준일: 2026-12-10 (최신 마감일 2026-12-10)
 - 검증된 ETF: **339/353 (96.0%)**
 - 공식 22개 지표: **22/22**
-- 추가 10개 세부 지표: **7/10 자동 정상**
+- 추가 10개 세부 지표: **6/10 자동 정상**
 - ISM 2개 수동 확인, NFCI가 오래되면 최신값으로 사용하지 않음.
-- 신규 주의/오류 코드: 없음
+- 신규 주의/오류 코드: EXTRA_UNAVAILABLE_INITIAL_CLAIMS
 
 ## 발견 문제
 
 | 수준 | 코드 | 내용 |
 |---|---|---|
 |KNOWN|NFCI_NOT_LIVE|NFCI latest official CSV status=stale, requires permitted manual verification|
+|WARN|EXTRA_UNAVAILABLE_INITIAL_CLAIMS|Supplemental automatic metric INITIAL_CLAIMS is stale; don't use as current|
 |ERROR|MODULE_JUDGMENT_ARCHIVE_ERROR|data/decisions/latest.json reports status ERROR|
 |ERROR|DECISIONS_INVALID_RECORD|ETF research decision evidence contains invalid records|
 
