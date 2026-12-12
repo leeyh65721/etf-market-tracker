@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-10",
-  "locked_sessions": 35,
+  "asof": "2026-12-11",
+  "locked_sessions": 36,
   "signal_count": 118,
   "summaries": {
     "5": {
@@ -27,13 +27,13 @@
     },
     "20": {
       "signals": 118,
-      "observed": 62,
-      "pending": 46,
+      "observed": 63,
+      "pending": 45,
       "unverifiable": 10,
       "outperformed_spy_count": 44,
-      "observed_outperformance_fraction": 0.70968,
-      "mean_excess_pp": 2.55851,
-      "median_excess_pp": 3.93071,
+      "observed_outperformance_fraction": 0.69841,
+      "mean_excess_pp": 2.41867,
+      "median_excess_pp": 3.85688,
       "assessment": "exploratory_only"
     }
   },
@@ -2620,7 +2620,11 @@
       "sessions_held": 20,
       "reference_entry_day": "2026-11-12",
       "reference_exit_day": "2026-12-11",
-      "result": "pending"
+      "result": "observed",
+      "etf_price_return_pct": -13.09683,
+      "spy_price_return_pct": -6.84568,
+      "excess_vs_spy_pp": -6.25115,
+      "outperform_spy": false
     },
     {
       "signal_day": "2026-11-12",
@@ -3805,12 +3809,12 @@
       "result": "pending"
     }
   ],
-  "generated_at_utc": "2026-12-11T12:11:50.438318+00:00",
+  "generated_at_utc": "2026-12-12T12:24:06.792347+00:00",
   "new_daily_lock_created": true,
-  "locked_current_us_date": "2026-12-10",
+  "locked_current_us_date": "2026-12-11",
   "current_technical_candidate_entries": 0,
   "latest_verified_universe_fraction": 0.96034,
-  "last_expected_closed_us_session": "2026-12-10",
+  "last_expected_closed_us_session": "2026-12-11",
   "warnings": [],
   "status": "OK",
   "interpretation": "Audit of technical-screen transitions ONLY, not ChatGPT ETF buy/hold recommendations. Next-session-close to subsequent-close is an observation proxy, NOT a tradable fill. The Yahoo auto-adjusted closes in separate frozen downloads may be revised around distributions, splits and provider corrections. Do not claim total-return accuracy, causality, live execution, or strategy superiority. No fees, FX or slippage included. A prospective sample of 30+ observations is exploratory, not proof."

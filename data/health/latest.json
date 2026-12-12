@@ -1,8 +1,8 @@
 {
-  "us_market_date": "2026-12-10",
-  "github_run_id": "48779862360",
-  "expected_latest_closed_nyse_session": "2026-12-10",
-  "generated_at_utc": "2026-12-11T12:13:44.877709+00:00",
+  "us_market_date": "2026-12-11",
+  "github_run_id": "48973727310",
+  "expected_latest_closed_nyse_session": "2026-12-11",
+  "generated_at_utc": "2026-12-12T12:25:11.256034+00:00",
   "status": "ERROR",
   "counts": {
     "etf_verified": 339,
@@ -64,9 +64,7 @@
       "detail": "ETF research decision evidence contains invalid records"
     }
   ],
-  "new_alert_codes": [
-    "EXTRA_UNAVAILABLE_INITIAL_CLAIMS"
-  ],
+  "new_alert_codes": [],
   "alert_summary": "new non-expected warning/error codes only; KNOWN values excluded",
   "not_a_market_signal": true,
   "guidance": "ERROR fails GitHub Actions after archival; WARN annotates success; KNOWN must still be reported separately."
