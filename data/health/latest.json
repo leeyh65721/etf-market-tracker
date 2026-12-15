@@ -1,13 +1,13 @@
 {
-  "us_market_date": "2026-12-11",
-  "github_run_id": "48973727310",
-  "expected_latest_closed_nyse_session": "2026-12-11",
-  "generated_at_utc": "2026-12-12T12:25:11.256034+00:00",
+  "us_market_date": "2026-12-15",
+  "github_run_id": "49595271717",
+  "expected_latest_closed_nyse_session": "2026-12-14",
+  "generated_at_utc": "2026-12-15T16:57:33.860486+00:00",
   "status": "ERROR",
   "counts": {
-    "etf_verified": 339,
+    "etf_verified": 338,
     "etf_universe": 353,
-    "etf_fraction": 0.96034,
+    "etf_fraction": 0.95751,
     "base_macro_ok": 22,
     "base_macro_expected": 22,
     "supplemental_ok": 6,
@@ -37,12 +37,17 @@
     "ETF_SCAN": "success",
     "BASE_MACRO": "success",
     "EXTRA_MACRO": "success",
-    "SCREEN_AUDIT": "success",
+    "SCREEN_AUDIT": "failure",
     "MARKET_LINKS": "success",
     "INDUSTRY_EVIDENCE": "success",
     "JUDGMENT_ARCHIVE": "success"
   },
   "findings": [
+    {
+      "level": "ERROR",
+      "code": "STALE_ETF_SESSION",
+      "detail": "Latest closed NYSE session 2026-12-14, scanner shows 2026-12-15"
+    },
     {
       "level": "KNOWN",
       "code": "NFCI_NOT_LIVE",
@@ -55,6 +60,21 @@
     },
     {
       "level": "ERROR",
+      "code": "STALE_SCREEN_AUDIT",
+      "detail": "data/quality/latest.json shows 2026-12-11 not 2026-12-15"
+    },
+    {
+      "level": "WARN",
+      "code": "LINKED_ETF_COVERAGE",
+      "detail": "Insufficient representative ETF same-session price pairs"
+    },
+    {
+      "level": "WARN",
+      "code": "LINKED_MACRO_ISSUES",
+      "detail": "1 macro-ETF link data issues"
+    },
+    {
+      "level": "ERROR",
       "code": "MODULE_JUDGMENT_ARCHIVE_ERROR",
       "detail": "data/decisions/latest.json reports status ERROR"
     },
@@ -62,9 +82,20 @@
       "level": "ERROR",
       "code": "DECISIONS_INVALID_RECORD",
       "detail": "ETF research decision evidence contains invalid records"
+    },
+    {
+      "level": "ERROR",
+      "code": "STEP_SCREEN_AUDIT",
+      "detail": "GitHub Actions stage outcome=failure"
     }
   ],
-  "new_alert_codes": [],
+  "new_alert_codes": [
+    "STALE_ETF_SESSION",
+    "STALE_SCREEN_AUDIT",
+    "LINKED_ETF_COVERAGE",
+    "LINKED_MACRO_ISSUES",
+    "STEP_SCREEN_AUDIT"
+  ],
   "alert_summary": "new non-expected warning/error codes only; KNOWN values excluded",
   "not_a_market_signal": true,
   "guidance": "ERROR fails GitHub Actions after archival; WARN annotates success; KNOWN must still be reported separately."
