@@ -1,6 +1,6 @@
 {
-  "market_date": "2026-12-15",
-  "generated_at_utc": "2026-12-15T16:55:44.741993+00:00",
+  "market_date": "2026-12-14",
+  "generated_at_utc": "2026-12-16T10:15:42.293474+00:00",
   "status": "ok",
   "requested_series_count": 22,
   "retrieved_series_count": 22,
@@ -8,7 +8,7 @@
   "source": "US Treasury, BLS, EIA, Cboe, ECB, and New York Fed official public sources",
   "credit_etf_proxies": {
     "status": "ok",
-    "asof": "2026-12-15",
+    "asof": "2026-12-14",
     "metric_type": "difference in ETF price returns, not yield spread/OAS",
     "caveats": [
       "ETF price returns exclude FX and may differ in duration, fees and distributions.",
@@ -19,14 +19,14 @@
       "HY_vs_treasury": {
         "credit_etf": "HYG",
         "treasury_etf": "IEF",
-        "5d_price_return_gap_pp": -1.482,
-        "21d_price_return_gap_pp": -3.192
+        "5d_price_return_gap_pp": -1.244,
+        "21d_price_return_gap_pp": -2.99
       },
       "IG_vs_treasury": {
         "credit_etf": "LQD",
         "treasury_etf": "IEF",
-        "5d_price_return_gap_pp": -0.626,
-        "21d_price_return_gap_pp": -1.062
+        "5d_price_return_gap_pp": -0.4,
+        "21d_price_return_gap_pp": -1.009
       }
     }
   },
@@ -254,15 +254,15 @@
       "frequency": "daily",
       "unit": "KRW/USD",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
-      "observation_date": "2026-12-15",
-      "value": 1341.55409,
-      "previous_date": "2026-12-14",
-      "previous_value": 1325.3766,
-      "change_previous": 16.17748,
+      "observation_date": "2026-12-14",
+      "value": 1325.3766,
+      "previous_date": "2026-12-11",
+      "previous_value": 1325.49908,
+      "change_previous": -0.12247,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-08",
-      "five_observation_change": 22.59779,
-      "five_observation_pct": 1.7133
+      "five_observation_reference_date": "2026-12-07",
+      "five_observation_change": 13.05263,
+      "five_observation_pct": 0.9946
     },
     {
       "series_id": "EUR_USD_ECB",
@@ -270,15 +270,15 @@
       "frequency": "daily",
       "unit": "USD/EUR",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
-      "observation_date": "2026-12-15",
-      "value": 1.0733,
-      "previous_date": "2026-12-14",
-      "previous_value": 1.0754,
-      "change_previous": -0.0021,
+      "observation_date": "2026-12-14",
+      "value": 1.0754,
+      "previous_date": "2026-12-11",
+      "previous_value": 1.082,
+      "change_previous": -0.0066,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-08",
-      "five_observation_change": -0.0113,
-      "five_observation_pct": -1.0419
+      "five_observation_reference_date": "2026-12-07",
+      "five_observation_change": -0.0111,
+      "five_observation_pct": -1.0216
     },
     {
       "series_id": "EFFR",
@@ -396,14 +396,6 @@
       "period": "2026-12-07 to 2026-12-14",
       "conditional_interpretation": "상승은 기업 차입비용과 주식 할인율에 부담이 될 수 있으나 성장 기대로 움직였을 수도 있음",
       "independently_verify": "연준과 국채 실질금리·기대물가·입찰 및 증시를 재확인"
-    },
-    {
-      "indicator": "USD_KRW_ECB",
-      "title": "원·달러 ECB 교차환율 변화",
-      "evidence": "+1.71",
-      "period": "2026-12-08 to 2026-12-15",
-      "conditional_interpretation": "달러 강세는 원화 기준 미국 ETF 평가액에는 긍정적일 수 있지만 환율 반전 위험도 증가",
-      "independently_verify": "서울 외환시장 USD/KRW 종가와 뉴욕 거래시각·교차환율 차이를 확인"
     }
   ],
   "errors": {},
