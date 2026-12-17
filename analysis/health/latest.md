@@ -1,7 +1,7 @@
 # ETF 자동 수집 종합 품질 상태
 
 - 상태: **ERROR**
-- 미국 시장 기준일: 2026-12-14 (최신 마감일 2026-12-15)
+- 미국 시장 기준일: 2026-12-16 (최신 마감일 2026-12-16)
 - 검증된 ETF: **338/353 (95.8%)**
 - 공식 22개 지표: **22/22**
 - 추가 10개 세부 지표: **6/10 자동 정상**
@@ -12,7 +12,6 @@
 
 | 수준 | 코드 | 내용 |
 |---|---|---|
-|ERROR|STALE_ETF_SESSION|Latest closed NYSE session 2026-12-15, scanner shows 2026-12-14|
 |KNOWN|NFCI_NOT_LIVE|NFCI latest official CSV status=stale, requires permitted manual verification|
 |WARN|EXTRA_UNAVAILABLE_INITIAL_CLAIMS|Supplemental automatic metric INITIAL_CLAIMS is stale; don't use as current|
 |ERROR|MODULE_JUDGMENT_ARCHIVE_ERROR|data/decisions/latest.json reports status ERROR|

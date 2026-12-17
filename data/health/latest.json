@@ -1,8 +1,8 @@
 {
-  "us_market_date": "2026-12-14",
-  "github_run_id": "49772572116",
-  "expected_latest_closed_nyse_session": "2026-12-15",
-  "generated_at_utc": "2026-12-16T10:17:22.830220+00:00",
+  "us_market_date": "2026-12-16",
+  "github_run_id": "49967116799",
+  "expected_latest_closed_nyse_session": "2026-12-16",
+  "generated_at_utc": "2026-12-17T03:25:01.967114+00:00",
   "status": "ERROR",
   "counts": {
     "etf_verified": 338,
@@ -43,11 +43,6 @@
     "JUDGMENT_ARCHIVE": "success"
   },
   "findings": [
-    {
-      "level": "ERROR",
-      "code": "STALE_ETF_SESSION",
-      "detail": "Latest closed NYSE session 2026-12-15, scanner shows 2026-12-14"
-    },
     {
       "level": "KNOWN",
       "code": "NFCI_NOT_LIVE",
