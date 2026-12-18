@@ -1,19 +1,19 @@
 # ETF 거시경제 자동 수집 품질 점검
 
-- 품질 상태: **OK**
-- 미국 시장 기준일: 2026-12-16
-- 점검 시각 UTC: 2026-12-17T03:23:58.737588+00:00
-- 거시 수집 생성 시각 UTC: 2026-12-17T03:23:58.658198+00:00
-- 기술 데이터 생성 시각 UTC: 2026-12-17T03:23:55.987404+00:00
-- 요청/수집/시차 기준 정상: **22 / 22 / 22**
+- 품질 상태: **WARN**
+- 미국 시장 기준일: 2026-12-17
+- 점검 시각 UTC: 2026-12-18T02:33:53.025727+00:00
+- 거시 수집 생성 시각 UTC: 2026-12-18T02:33:52.944127+00:00
+- 기술 데이터 생성 시각 UTC: 2026-12-18T02:33:51.041600+00:00
+- 요청/수집/시차 기준 정상: **22 / 14 / 14**
 
 ## 분야별 수집 상태
 
 | 분야 | 정상 | 요청 | 누락 또는 오래됨 |
 |---|---:|---:|---|
 | treasury | 4 | 4 | - |
-| inflation | 4 | 4 | - |
-| labor | 6 | 6 | - |
+| inflation | 2 | 4 | CPI_SHELTER, PPI_FD |
+| labor | 0 | 6 | UNRATE, PAYROLLS, JOLTS_OPENINGS, LFPR, AVG_HOURLY_EARNINGS, AVG_WEEKLY_HOURS |
 | energy | 2 | 2 | - |
 | volatility | 2 | 2 | - |
 | foreign_exchange | 2 | 2 | - |
@@ -21,11 +21,20 @@
 
 ## 발견한 문제
 
-- 자동 품질 검사상 이상 없음. 시장이 안전하다는 의미는 아님.
+- Macro status is partial, not ok
+- Missing required series: AVG_HOURLY_EARNINGS, AVG_WEEKLY_HOURS, CPI_SHELTER, JOLTS_OPENINGS, LFPR, PAYROLLS, PPI_FD, UNRATE
+- Source failures: 8
 
 ## 원출처 오류
 
-- 없음
+- UNRATE: RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ
+- PAYROLLS: RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ
+- PPI_FD: RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ
+- JOLTS_OPENINGS: RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ
+- LFPR: RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ
+- AVG_HOURLY_EARNINGS: RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ
+- AVG_WEEKLY_HOURS: RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ
+- CPI_SHELTER: RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ
 
 ## 사용 시 주의
 
