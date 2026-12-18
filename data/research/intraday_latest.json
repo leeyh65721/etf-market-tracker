@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T18:56:35.026928+00:00",
+  "checked_at_utc": "2026-12-18T22:49:44.243417+00:00",
   "status": "WARN",
   "observations": [],
   "errors": [],
@@ -7,5 +7,5 @@
     "unofficial delayed bars; not fills",
     "price conditions only; volume/relative strength not confirmed"
   ],
-  "reason": "no_plan"
+  "reason": "market_closed"
 }
