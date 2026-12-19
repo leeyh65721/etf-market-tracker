@@ -3959,12 +3959,12 @@
       "result": "pending"
     }
   ],
-  "generated_at_utc": "2026-12-18T02:33:51.845815+00:00",
-  "new_daily_lock_created": true,
+  "generated_at_utc": "2026-12-19T02:26:18.125712+00:00",
+  "new_daily_lock_created": false,
   "locked_current_us_date": "2026-12-17",
   "current_technical_candidate_entries": 3,
   "latest_verified_universe_fraction": 0.60623,
-  "last_expected_closed_us_session": "2026-12-17",
+  "last_expected_closed_us_session": "2026-12-18",
   "warnings": [
     "Only 60.6% of universe had validated price/screen data"
   ],

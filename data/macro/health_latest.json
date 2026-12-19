@@ -1,10 +1,10 @@
 {
-  "status": "WARN",
+  "status": "OK",
   "market_date": "2026-12-17",
-  "source_macro_status": "partial",
+  "source_macro_status": "ok",
   "requested": 22,
-  "retrieved": 14,
-  "current": 14,
+  "retrieved": 22,
+  "current": 22,
   "critical_missing": [],
   "categories": {
     "treasury": {
@@ -13,24 +13,14 @@
       "missing_or_stale": []
     },
     "inflation": {
-      "ok": 2,
+      "ok": 4,
       "required": 4,
-      "missing_or_stale": [
-        "CPI_SHELTER",
-        "PPI_FD"
-      ]
+      "missing_or_stale": []
     },
     "labor": {
-      "ok": 0,
+      "ok": 6,
       "required": 6,
-      "missing_or_stale": [
-        "UNRATE",
-        "PAYROLLS",
-        "JOLTS_OPENINGS",
-        "LFPR",
-        "AVG_HOURLY_EARNINGS",
-        "AVG_WEEKLY_HOURS"
-      ]
+      "missing_or_stale": []
     },
     "energy": {
       "ok": 2,
@@ -53,23 +43,10 @@
       "missing_or_stale": []
     }
   },
-  "messages": [
-    "Macro status is partial, not ok",
-    "Missing required series: AVG_HOURLY_EARNINGS, AVG_WEEKLY_HOURS, CPI_SHELTER, JOLTS_OPENINGS, LFPR, PAYROLLS, PPI_FD, UNRATE",
-    "Source failures: 8"
-  ],
-  "source_errors": {
-    "UNRATE": "RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ",
-    "PAYROLLS": "RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ",
-    "PPI_FD": "RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ",
-    "JOLTS_OPENINGS": "RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ",
-    "LFPR": "RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ",
-    "AVG_HOURLY_EARNINGS": "RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ",
-    "AVG_WEEKLY_HOURS": "RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ",
-    "CPI_SHELTER": "RuntimeError: ValueError: BLS API status REQUEST_NOT_PROCESSED: ['Request could not be serviced, as the daily threshold for total number of requ"
-  },
-  "macro_generated_at_utc": "2026-12-18T02:33:52.944127+00:00",
-  "technical_generated_at_utc": "2026-12-18T02:33:51.041600+00:00",
-  "checked_at_utc": "2026-12-18T02:33:53.025727+00:00",
+  "messages": [],
+  "source_errors": {},
+  "macro_generated_at_utc": "2026-12-19T02:26:20.053478+00:00",
+  "technical_generated_at_utc": "2026-12-19T02:26:17.194127+00:00",
+  "checked_at_utc": "2026-12-19T02:26:20.135343+00:00",
   "important_note": "Data collection health only; not a statement about market risk. Publication and revision lag still require verification."
 }

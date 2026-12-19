@@ -1,14 +1,14 @@
 {
   "us_market_date": "2026-12-17",
-  "github_run_id": "50210158424",
-  "expected_latest_closed_nyse_session": "2026-12-17",
-  "generated_at_utc": "2026-12-18T02:35:18.394156+00:00",
+  "github_run_id": "50431400806",
+  "expected_latest_closed_nyse_session": "2026-12-18",
+  "generated_at_utc": "2026-12-19T02:28:08.927301+00:00",
   "status": "ERROR",
   "counts": {
-    "etf_verified": 214,
+    "etf_verified": 335,
     "etf_universe": 353,
-    "etf_fraction": 0.60623,
-    "base_macro_ok": 14,
+    "etf_fraction": 0.94901,
+    "base_macro_ok": 22,
     "base_macro_expected": 22,
     "supplemental_ok": 6,
     "supplemental_expected": 10,
@@ -45,18 +45,13 @@
   "findings": [
     {
       "level": "ERROR",
-      "code": "ETF_COVERAGE_LOW",
-      "detail": "Verified 214/353 (60.6%), required >=85%"
+      "code": "STALE_ETF_SESSION",
+      "detail": "Latest closed NYSE session 2026-12-18, scanner shows 2026-12-17"
     },
     {
-      "level": "ERROR",
-      "code": "BASE_MACRO_INCOMPLETE",
-      "detail": "Baseline 14/22 ok, source state partial"
-    },
-    {
-      "level": "ERROR",
-      "code": "BASE_MACRO_HEALTH_UNSAFE",
-      "detail": "Baseline macro health=WARN date=2026-12-17"
+      "level": "WARN",
+      "code": "ETF_COVERAGE_WATCH",
+      "detail": "Verified ETF universe 335/353 (94.9%)"
     },
     {
       "level": "KNOWN",
@@ -85,10 +80,8 @@
     }
   ],
   "new_alert_codes": [
-    "ETF_COVERAGE_LOW",
-    "BASE_MACRO_INCOMPLETE",
-    "BASE_MACRO_HEALTH_UNSAFE",
-    "MODULE_SCREEN_AUDIT_WARN"
+    "STALE_ETF_SESSION",
+    "ETF_COVERAGE_WATCH"
   ],
   "alert_summary": "new non-expected warning/error codes only; KNOWN values excluded",
   "not_a_market_signal": true,

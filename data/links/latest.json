@@ -1,6 +1,6 @@
 {
   "us_market_date": "2026-12-17",
-  "generated_at_utc": "2026-12-18T02:35:16.407401+00:00",
+  "generated_at_utc": "2026-12-19T02:28:06.764463+00:00",
   "market": {
     "status": "ok",
     "market_date": "2026-12-17",
@@ -108,8 +108,11 @@
       {
         "ticker": "XLC",
         "exposure": "커뮤니케이션서비스",
-        "status": "unavailable",
-        "reason": "missing price pair"
+        "status": "observed",
+        "price_return_pct": 2.1324,
+        "previous_close_usd": 108.8,
+        "current_close_usd": 111.12,
+        "excess_vs_spy_pp": -1.17
       },
       {
         "ticker": "IWM",
@@ -157,7 +160,7 @@
         "excess_vs_spy_pp": -3.4954
       }
     ],
-    "coverage_count": 16
+    "coverage_count": 17
   },
   "macro_observations": [
     {
@@ -294,13 +297,13 @@
       "name": "뉴욕연준 실효 연방기금금리",
       "value": 4.14,
       "unit": "%",
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-17",
       "source_url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/120.json",
       "frequency": "daily",
       "publication_date_verified": false,
-      "same_market_date_observation": false,
+      "same_market_date_observation": true,
       "previous_value": 4.14,
-      "previous_observation_date": "2026-12-15",
+      "previous_observation_date": "2026-12-16",
       "delta_observation_units": 0.0,
       "value_changed": false
     },
@@ -308,16 +311,16 @@
       "series_id": "SOFR",
       "source_group": "core",
       "name": "뉴욕연준 담보부 익일조달금리",
-      "value": 4.18,
+      "value": 4.17,
       "unit": "%",
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-17",
       "source_url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/120.json",
       "frequency": "daily",
       "publication_date_verified": false,
-      "same_market_date_observation": false,
-      "previous_value": 4.2,
-      "previous_observation_date": "2026-12-15",
-      "delta_observation_units": -0.02,
+      "same_market_date_observation": true,
+      "previous_value": 4.18,
+      "previous_observation_date": "2026-12-16",
+      "delta_observation_units": -0.01,
       "value_changed": true
     },
     {
@@ -350,6 +353,86 @@
       "previous_value": 339.9,
       "previous_observation_date": "2026-10-01",
       "delta_observation_units": 0.832,
+      "value_changed": true
+    },
+    {
+      "series_id": "PPI_FD",
+      "source_group": "core",
+      "name": "미국 PPI 최종수요 비계절조정",
+      "value": 159.184,
+      "unit": "index",
+      "observation_date": "2026-11-01",
+      "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/WPUFD4",
+      "frequency": "monthly",
+      "publication_date_verified": false,
+      "same_market_date_observation": false,
+      "previous_value": 159.923,
+      "previous_observation_date": "2026-10-01",
+      "delta_observation_units": -0.739,
+      "value_changed": true
+    },
+    {
+      "series_id": "UNRATE",
+      "source_group": "core",
+      "name": "미국 실업률 계절조정",
+      "value": 4.0,
+      "unit": "%",
+      "observation_date": "2026-11-01",
+      "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS14000000",
+      "frequency": "monthly",
+      "publication_date_verified": false,
+      "same_market_date_observation": false,
+      "previous_value": 4.1,
+      "previous_observation_date": "2026-10-01",
+      "delta_observation_units": -0.1,
+      "value_changed": true
+    },
+    {
+      "series_id": "PAYROLLS",
+      "source_group": "core",
+      "name": "미국 비농업 고용 계절조정",
+      "value": 159209.0,
+      "unit": "thousand",
+      "observation_date": "2026-11-01",
+      "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0000000001",
+      "frequency": "monthly",
+      "publication_date_verified": false,
+      "same_market_date_observation": false,
+      "previous_value": 159215.0,
+      "previous_observation_date": "2026-10-01",
+      "delta_observation_units": -6.0,
+      "value_changed": true
+    },
+    {
+      "series_id": "JOLTS_OPENINGS",
+      "source_group": "core",
+      "name": "미국 전체 구인 공석 JOLTS",
+      "value": 7739.0,
+      "unit": "thousand",
+      "observation_date": "2026-10-01",
+      "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/JTS000000000000000JOL",
+      "frequency": "monthly",
+      "publication_date_verified": false,
+      "same_market_date_observation": false,
+      "previous_value": 7525.0,
+      "previous_observation_date": "2026-09-01",
+      "delta_observation_units": 214.0,
+      "value_changed": true
+    },
+    {
+      "series_id": "AVG_HOURLY_EARNINGS",
+      "source_group": "core",
+      "name": "미국 민간 시간당 평균임금",
+      "value": 38.1,
+      "unit": "USD/hour",
+      "observation_date": "2026-11-01",
+      "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0500000003",
+      "frequency": "monthly",
+      "publication_date_verified": false,
+      "same_market_date_observation": false,
+      "previous_value": 38.02,
+      "previous_observation_date": "2026-10-01",
+      "delta_observation_units": 0.08,
       "value_changed": true
     },
     {
@@ -424,7 +507,7 @@
       "series_id": "SP500_BREADTH",
       "source_group": "supplemental",
       "name": "S&P 500 구성종목 상승 비율(자체 산출)",
-      "value": 81.71296,
+      "value": 82.50497,
       "unit": "% constituents up",
       "observation_date": "2026-12-17",
       "source_url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
@@ -432,6 +515,38 @@
       "publication_date_verified": false,
       "same_market_date_observation": true,
       "value_changed": null
+    },
+    {
+      "series_id": "AVG_WEEKLY_HOURS",
+      "source_group": "core",
+      "name": "미국 민간 평균 주간 근로시간",
+      "value": 34.4,
+      "unit": "hours",
+      "observation_date": "2026-11-01",
+      "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CES0500000002",
+      "frequency": "monthly",
+      "publication_date_verified": false,
+      "same_market_date_observation": false,
+      "previous_value": 34.4,
+      "previous_observation_date": "2026-10-01",
+      "delta_observation_units": 0.0,
+      "value_changed": false
+    },
+    {
+      "series_id": "CPI_SHELTER",
+      "source_group": "core",
+      "name": "미국 주거비 CPI 계절조정",
+      "value": 434.992,
+      "unit": "index",
+      "observation_date": "2026-11-01",
+      "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SAH1",
+      "frequency": "monthly",
+      "publication_date_verified": false,
+      "same_market_date_observation": false,
+      "previous_value": 433.224,
+      "previous_observation_date": "2026-10-01",
+      "delta_observation_units": 1.768,
+      "value_changed": true
     },
     {
       "series_id": "EUR_USD_ECB",
@@ -447,6 +562,22 @@
       "previous_value": 1.0704,
       "previous_observation_date": "2026-12-16",
       "delta_observation_units": 0.0007,
+      "value_changed": true
+    },
+    {
+      "series_id": "LFPR",
+      "source_group": "core",
+      "name": "미국 경제활동참가율",
+      "value": 61.8,
+      "unit": "%",
+      "observation_date": "2026-11-01",
+      "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/LNS11300000",
+      "frequency": "monthly",
+      "publication_date_verified": false,
+      "same_market_date_observation": false,
+      "previous_value": 61.9,
+      "previous_observation_date": "2026-10-01",
+      "delta_observation_units": -0.1,
       "value_changed": true
     },
     {
