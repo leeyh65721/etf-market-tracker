@@ -1,13 +1,13 @@
 {
-  "us_market_date": "2026-12-17",
-  "github_run_id": "50431400806",
-  "expected_latest_closed_nyse_session": "2026-12-18",
-  "generated_at_utc": "2026-12-19T02:28:08.927301+00:00",
+  "us_market_date": "2026-12-21",
+  "github_run_id": "50968002031",
+  "expected_latest_closed_nyse_session": "2026-12-21",
+  "generated_at_utc": "2026-12-22T04:02:29.144240+00:00",
   "status": "ERROR",
   "counts": {
-    "etf_verified": 335,
+    "etf_verified": 337,
     "etf_universe": 353,
-    "etf_fraction": 0.94901,
+    "etf_fraction": 0.95467,
     "base_macro_ok": 22,
     "base_macro_expected": 22,
     "supplemental_ok": 6,
@@ -28,7 +28,7 @@
     "SP500_BREADTH": "ok"
   },
   "module_status": {
-    "screen_audit": "WARN",
+    "screen_audit": "OK",
     "macro_etf_links": "available",
     "industry_evidence": "OK",
     "judgment_archive": "ERROR"
@@ -44,16 +44,6 @@
   },
   "findings": [
     {
-      "level": "ERROR",
-      "code": "STALE_ETF_SESSION",
-      "detail": "Latest closed NYSE session 2026-12-18, scanner shows 2026-12-17"
-    },
-    {
-      "level": "WARN",
-      "code": "ETF_COVERAGE_WATCH",
-      "detail": "Verified ETF universe 335/353 (94.9%)"
-    },
-    {
       "level": "KNOWN",
       "code": "NFCI_NOT_LIVE",
       "detail": "NFCI latest official CSV status=stale, requires permitted manual verification"
@@ -65,8 +55,13 @@
     },
     {
       "level": "WARN",
-      "code": "MODULE_SCREEN_AUDIT_WARN",
-      "detail": "data/quality/latest.json reports status WARN"
+      "code": "LINKED_ETF_COVERAGE",
+      "detail": "Insufficient representative ETF same-session price pairs"
+    },
+    {
+      "level": "WARN",
+      "code": "LINKED_MACRO_ISSUES",
+      "detail": "1 macro-ETF link data issues"
     },
     {
       "level": "ERROR",
@@ -80,8 +75,8 @@
     }
   ],
   "new_alert_codes": [
-    "STALE_ETF_SESSION",
-    "ETF_COVERAGE_WATCH"
+    "LINKED_ETF_COVERAGE",
+    "LINKED_MACRO_ISSUES"
   ],
   "alert_summary": "new non-expected warning/error codes only; KNOWN values excluded",
   "not_a_market_signal": true,
