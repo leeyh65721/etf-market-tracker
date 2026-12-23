@@ -1,7 +1,7 @@
 # 경제지표 관측과 ETF 시장 움직임 — 2026-12-21 미국장
 
 > **단순 동시 관측 표. 인과관계·예측력·매수신호가 아님.**
-- 작성(UTC): 2026-12-22T04:02:27.209030+00:00
+- 작성(UTC): 2026-12-23T03:30:44.057521+00:00
 - ETF 가격 관측일: 2026-12-18 → 2026-12-21
 - 검증된 대표 ETF 종가 쌍: 0/17
 - 거시지표 관측 기간과 실제 발표 시각은 다를 수 있음. 경제지표가 ETF를 움직였다고 단정하지 않음.
@@ -23,8 +23,8 @@
 |VVIX|2026-12-21|87.38 index|-0.2 index|예(발표시각 미확인)|[기관](https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv)|
 |WTI|2026-12-15|77.73 USD/barrel|-1.46 USD/barrel|아니오|[기관](https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls)|
 |BRENT|2026-12-15|83.33 USD/barrel|-0.95 USD/barrel|아니오|[기관](https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls)|
-|EFFR|2026-12-18|4.14 %|+0 %|아니오|[기관](https://markets.newyorkfed.org/api/rates/unsecured/effr/last/120.json)|
-|SOFR|2026-12-18|4.18 %|+0.01 %|아니오|[기관](https://markets.newyorkfed.org/api/rates/secured/sofr/last/120.json)|
+|EFFR|2026-12-21|4.14 %|+0 %|예(발표시각 미확인)|[기관](https://markets.newyorkfed.org/api/rates/unsecured/effr/last/120.json)|
+|SOFR|2026-12-21|4.17 %|-0.01 %|예(발표시각 미확인)|[기관](https://markets.newyorkfed.org/api/rates/secured/sofr/last/120.json)|
 |CPI_HEADLINE|2026-11-01|337.196 index|-0.28 index|아니오|[기관](https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SA0)|
 |CPI_CORE|2026-11-01|340.732 index|+0.832 index|아니오|[기관](https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SA0L1E)|
 |PPI_FD|2026-11-01|159.184 index|-0.739 index|아니오|[기관](https://api.bls.gov/publicAPI/v2/timeseries/data/WPUFD4)|

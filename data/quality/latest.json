@@ -3995,12 +3995,12 @@
       "result": "pending"
     }
   ],
-  "generated_at_utc": "2026-12-22T04:01:22.839822+00:00",
-  "new_daily_lock_created": true,
+  "generated_at_utc": "2026-12-23T03:29:05.526480+00:00",
+  "new_daily_lock_created": false,
   "locked_current_us_date": "2026-12-21",
   "current_technical_candidate_entries": 0,
   "latest_verified_universe_fraction": 0.95467,
-  "last_expected_closed_us_session": "2026-12-21",
+  "last_expected_closed_us_session": "2026-12-22",
   "warnings": [],
   "status": "OK",
   "interpretation": "Audit of technical-screen transitions ONLY, not ChatGPT ETF buy/hold recommendations. Next-session-close to subsequent-close is an observation proxy, NOT a tradable fill. The Yahoo auto-adjusted closes in separate frozen downloads may be revised around distributions, splits and provider corrections. Do not claim total-return accuracy, causality, live execution, or strategy superiority. No fees, FX or slippage included. A prospective sample of 30+ observations is exploratory, not proof."
