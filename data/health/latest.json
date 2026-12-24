@@ -1,13 +1,13 @@
 {
-  "us_market_date": "2026-12-21",
-  "github_run_id": "51237778129",
-  "expected_latest_closed_nyse_session": "2026-12-22",
-  "generated_at_utc": "2026-12-23T03:30:46.236595+00:00",
+  "us_market_date": "2026-12-23",
+  "github_run_id": "51501217122",
+  "expected_latest_closed_nyse_session": "2026-12-23",
+  "generated_at_utc": "2026-12-24T03:35:02.534031+00:00",
   "status": "ERROR",
   "counts": {
-    "etf_verified": 335,
+    "etf_verified": 214,
     "etf_universe": 353,
-    "etf_fraction": 0.94901,
+    "etf_fraction": 0.60623,
     "base_macro_ok": 22,
     "base_macro_expected": 22,
     "supplemental_ok": 6,
@@ -28,7 +28,7 @@
     "SP500_BREADTH": "ok"
   },
   "module_status": {
-    "screen_audit": "OK",
+    "screen_audit": "WARN",
     "macro_etf_links": "available",
     "industry_evidence": "OK",
     "judgment_archive": "ERROR"
@@ -45,13 +45,8 @@
   "findings": [
     {
       "level": "ERROR",
-      "code": "STALE_ETF_SESSION",
-      "detail": "Latest closed NYSE session 2026-12-22, scanner shows 2026-12-21"
-    },
-    {
-      "level": "WARN",
-      "code": "ETF_COVERAGE_WATCH",
-      "detail": "Verified ETF universe 335/353 (94.9%)"
+      "code": "ETF_COVERAGE_LOW",
+      "detail": "Verified 214/353 (60.6%), required >=85%"
     },
     {
       "level": "KNOWN",
@@ -62,6 +57,11 @@
       "level": "WARN",
       "code": "EXTRA_UNAVAILABLE_INITIAL_CLAIMS",
       "detail": "Supplemental automatic metric INITIAL_CLAIMS is stale; don't use as current"
+    },
+    {
+      "level": "WARN",
+      "code": "MODULE_SCREEN_AUDIT_WARN",
+      "detail": "data/quality/latest.json reports status WARN"
     },
     {
       "level": "WARN",
@@ -85,8 +85,8 @@
     }
   ],
   "new_alert_codes": [
-    "STALE_ETF_SESSION",
-    "ETF_COVERAGE_WATCH"
+    "ETF_COVERAGE_LOW",
+    "MODULE_SCREEN_AUDIT_WARN"
   ],
   "alert_summary": "new non-expected warning/error codes only; KNOWN values excluded",
   "not_a_market_signal": true,

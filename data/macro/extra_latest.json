@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-23T03:30:43.448123+00:00",
-  "market_date": "2026-12-21",
+  "generated_at_utc": "2026-12-24T03:35:00.169608+00:00",
+  "market_date": "2026-12-23",
   "coverage": "8 named categories, 10 separately labelled indicators",
   "requested_indicators": 10,
   "ok_indicators": 6,
@@ -70,16 +70,16 @@
       "series_id": "CORE_PCE",
       "name": "근원 PCE 물가(전년대비)",
       "frequency": "monthly",
-      "value": 3.3,
+      "value": 3.4,
       "unit": "% YoY",
-      "observation_date": "2026-10-01",
+      "observation_date": "2026-11-01",
       "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
       "collection_method": "BEA headline chart",
       "notes": "Released core PCE year-over-year rate; release date requires independent checking",
-      "previous_value": 3.1,
-      "previous_date": "2026-09-01",
+      "previous_value": 3.3,
+      "previous_date": "2026-10-01",
       "status": "ok",
-      "age_days": 81
+      "age_days": 52
     },
     {
       "series_id": "INITIAL_CLAIMS",
@@ -87,12 +87,12 @@
       "frequency": "weekly",
       "value": 181000.0,
       "unit": "persons",
-      "observation_date": "2025-12-12",
+      "observation_date": "2025-12-19",
       "source_url": "https://www.dol.gov/ui/data.pdf",
       "collection_method": "DOL Weekly Claims PDF",
       "notes": "Seasonally adjusted initial claims; week ending date",
       "status": "stale",
-      "age_days": 374
+      "age_days": 369
     },
     {
       "series_id": "RETAIL_SALES",
@@ -105,7 +105,7 @@
       "collection_method": "Census advance retail release summary",
       "notes": "Seasonally adjusted but nominal; retail plus food services, subject to revisions",
       "status": "ok",
-      "age_days": 50
+      "age_days": 52
     },
     {
       "series_id": "NFCI",
@@ -120,7 +120,7 @@
       "previous_value": -0.498,
       "previous_date": "2026-04-17",
       "status": "stale",
-      "age_days": 241
+      "age_days": 243
     },
     {
       "series_id": "MFG_NEW_ORDERS",
@@ -133,20 +133,20 @@
       "collection_method": "Census M3 release summary",
       "notes": "Nominal seasonally adjusted order change; zero may be rounded 'virtually unchanged'",
       "status": "ok",
-      "age_days": 81
+      "age_days": 83
     },
     {
       "series_id": "DURABLE_NEW_ORDERS",
       "name": "미국 내구재 신규주문(전월비)",
       "frequency": "monthly",
-      "value": 0.2,
+      "value": -1.6,
       "unit": "% m/m",
-      "observation_date": "2026-10-01",
+      "observation_date": "2026-11-01",
       "source_url": "https://www.census.gov/manufacturing/m3/adv/current/index.html",
       "collection_method": "Census M3 release summary",
       "notes": "Nominal seasonally adjusted order change; zero may be rounded 'virtually unchanged'",
       "status": "ok",
-      "age_days": 81
+      "age_days": 52
     },
     {
       "series_id": "ISM_MANUFACTURING",
@@ -174,22 +174,22 @@
       "notes": "Quarterly real GDP, annualized; check latest revision",
       "previous_value": 2.2,
       "status": "ok",
-      "age_days": 173
+      "age_days": 175
     },
     {
       "series_id": "SP500_BREADTH",
       "name": "S&P 500 구성종목 상승 비율(자체 산출)",
       "frequency": "daily",
-      "value": 60.63618,
+      "value": 83.02326,
       "unit": "% constituents up",
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-23",
       "source_url": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
       "collection_method": "S&P 500 listed constituents via Wikipedia, adjusted daily close via yfinance",
       "notes": "Advancing / all valid constituents; not NYSE-wide A/D ratio; prices unofficial",
-      "sample_size": 503,
-      "advanced": 305,
-      "declined": 197,
-      "unchanged": 1,
+      "sample_size": 430,
+      "advanced": 357,
+      "declined": 73,
+      "unchanged": 0,
       "universe_size": 503,
       "status": "ok",
       "age_days": 0

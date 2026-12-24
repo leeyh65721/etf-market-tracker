@@ -1,21 +1,21 @@
 # ETF 자동 수집 종합 품질 상태
 
 - 상태: **ERROR**
-- 미국 시장 기준일: 2026-12-21 (최신 마감일 2026-12-22)
-- 검증된 ETF: **335/353 (94.9%)**
+- 미국 시장 기준일: 2026-12-23 (최신 마감일 2026-12-23)
+- 검증된 ETF: **214/353 (60.6%)**
 - 공식 22개 지표: **22/22**
 - 추가 10개 세부 지표: **6/10 자동 정상**
 - ISM 2개 수동 확인, NFCI가 오래되면 최신값으로 사용하지 않음.
-- 신규 주의/오류 코드: STALE_ETF_SESSION, ETF_COVERAGE_WATCH
+- 신규 주의/오류 코드: ETF_COVERAGE_LOW, MODULE_SCREEN_AUDIT_WARN
 
 ## 발견 문제
 
 | 수준 | 코드 | 내용 |
 |---|---|---|
-|ERROR|STALE_ETF_SESSION|Latest closed NYSE session 2026-12-22, scanner shows 2026-12-21|
-|WARN|ETF_COVERAGE_WATCH|Verified ETF universe 335/353 (94.9%)|
+|ERROR|ETF_COVERAGE_LOW|Verified 214/353 (60.6%), required >=85%|
 |KNOWN|NFCI_NOT_LIVE|NFCI latest official CSV status=stale, requires permitted manual verification|
 |WARN|EXTRA_UNAVAILABLE_INITIAL_CLAIMS|Supplemental automatic metric INITIAL_CLAIMS is stale; don't use as current|
+|WARN|MODULE_SCREEN_AUDIT_WARN|data/quality/latest.json reports status WARN|
 |WARN|LINKED_ETF_COVERAGE|Insufficient representative ETF same-session price pairs|
 |WARN|LINKED_MACRO_ISSUES|1 macro-ETF link data issues|
 |ERROR|MODULE_JUDGMENT_ARCHIVE_ERROR|data/decisions/latest.json reports status ERROR|
@@ -25,7 +25,7 @@
 
 |모듈|상태|
 |---|---|
-|screen_audit|OK|
+|screen_audit|WARN|
 |macro_etf_links|available|
 |industry_evidence|OK|
 |judgment_archive|ERROR|
