@@ -1,6 +1,6 @@
 {
-  "market_date": "2026-12-23",
-  "generated_at_utc": "2026-12-24T03:33:41.077342+00:00",
+  "market_date": "2026-12-24",
+  "generated_at_utc": "2026-12-25T03:16:10.228836+00:00",
   "status": "ok",
   "requested_series_count": 22,
   "retrieved_series_count": 22,
@@ -8,7 +8,7 @@
   "source": "US Treasury, BLS, EIA, Cboe, ECB, and New York Fed official public sources",
   "credit_etf_proxies": {
     "status": "ok",
-    "asof": "2026-12-23",
+    "asof": "2026-12-24",
     "metric_type": "difference in ETF price returns, not yield spread/OAS",
     "caveats": [
       "ETF price returns exclude FX and may differ in duration, fees and distributions.",
@@ -19,14 +19,14 @@
       "HY_vs_treasury": {
         "credit_etf": "HYG",
         "treasury_etf": "IEF",
-        "5d_price_return_gap_pp": 1.483,
-        "21d_price_return_gap_pp": 0.928
+        "5d_price_return_gap_pp": 0.817,
+        "21d_price_return_gap_pp": 1.293
       },
       "IG_vs_treasury": {
         "credit_etf": "LQD",
         "treasury_etf": "IEF",
-        "5d_price_return_gap_pp": 0.616,
-        "21d_price_return_gap_pp": 0.274
+        "5d_price_return_gap_pp": 0.167,
+        "21d_price_return_gap_pp": 0.441
       }
     }
   },
@@ -51,15 +51,15 @@
       "frequency": "daily",
       "unit": "%",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "observation_date": "2026-12-23",
-      "value": 4.86,
-      "previous_date": "2026-12-22",
-      "previous_value": 4.85,
-      "change_previous": 0.01,
+      "observation_date": "2026-12-24",
+      "value": 4.85,
+      "previous_date": "2026-12-23",
+      "previous_value": 4.86,
+      "change_previous": -0.01,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-16",
-      "five_observation_change": 0.15,
-      "five_observation_pct": 3.1847
+      "five_observation_reference_date": "2026-12-17",
+      "five_observation_change": 0.04,
+      "five_observation_pct": 0.8316
     },
     {
       "series_id": "T10Y",
@@ -67,15 +67,15 @@
       "frequency": "daily",
       "unit": "%",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "observation_date": "2026-12-23",
-      "value": 5.03,
-      "previous_date": "2026-12-22",
-      "previous_value": 5.02,
+      "observation_date": "2026-12-24",
+      "value": 5.04,
+      "previous_date": "2026-12-23",
+      "previous_value": 5.03,
       "change_previous": 0.01,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-16",
-      "five_observation_change": 0.13,
-      "five_observation_pct": 2.6531
+      "five_observation_reference_date": "2026-12-17",
+      "five_observation_change": 0.05,
+      "five_observation_pct": 1.002
     },
     {
       "series_id": "T10Y_REAL",
@@ -83,15 +83,15 @@
       "frequency": "daily",
       "unit": "%",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "observation_date": "2026-12-23",
-      "value": 2.86,
-      "previous_date": "2026-12-22",
+      "observation_date": "2026-12-24",
+      "value": 2.87,
+      "previous_date": "2026-12-23",
       "previous_value": 2.86,
-      "change_previous": 0.0,
+      "change_previous": 0.01,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-16",
-      "five_observation_change": 0.05,
-      "five_observation_pct": 1.7794
+      "five_observation_reference_date": "2026-12-17",
+      "five_observation_change": 0.01,
+      "five_observation_pct": 0.3497
     },
     {
       "series_id": "T10Y2Y",
@@ -99,15 +99,15 @@
       "frequency": "daily",
       "unit": "%p",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-      "observation_date": "2026-12-23",
-      "value": 0.17,
-      "previous_date": "2026-12-22",
+      "observation_date": "2026-12-24",
+      "value": 0.19,
+      "previous_date": "2026-12-23",
       "previous_value": 0.17,
-      "change_previous": 0.0,
+      "change_previous": 0.02,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-16",
-      "five_observation_change": -0.02,
-      "five_observation_pct": -10.5263
+      "five_observation_reference_date": "2026-12-17",
+      "five_observation_change": 0.01,
+      "five_observation_pct": 5.5556
     },
     {
       "series_id": "CPI_HEADLINE",
@@ -222,15 +222,15 @@
       "frequency": "daily",
       "unit": "index",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-      "observation_date": "2026-12-23",
-      "value": 15.68,
-      "previous_date": "2026-12-22",
-      "previous_value": 17.35,
-      "change_previous": -1.67,
+      "observation_date": "2026-12-24",
+      "value": 14.82,
+      "previous_date": "2026-12-23",
+      "previous_value": 15.68,
+      "change_previous": -0.86,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-16",
-      "five_observation_change": -8.09,
-      "five_observation_pct": -34.0345
+      "five_observation_reference_date": "2026-12-17",
+      "five_observation_change": -5.56,
+      "five_observation_pct": -27.2816
     },
     {
       "series_id": "VVIX",
@@ -238,15 +238,15 @@
       "frequency": "daily",
       "unit": "index",
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv",
-      "observation_date": "2026-12-23",
-      "value": 81.53,
-      "previous_date": "2026-12-22",
-      "previous_value": 87.35,
-      "change_previous": -5.82,
+      "observation_date": "2026-12-24",
+      "value": 79.12,
+      "previous_date": "2026-12-23",
+      "previous_value": 81.53,
+      "change_previous": -2.41,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-16",
-      "five_observation_change": -18.36,
-      "five_observation_pct": -18.3802
+      "five_observation_reference_date": "2026-12-17",
+      "five_observation_change": -13.87,
+      "five_observation_pct": -14.9156
     },
     {
       "series_id": "USD_KRW_ECB",
@@ -254,15 +254,15 @@
       "frequency": "daily",
       "unit": "KRW/USD",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
-      "observation_date": "2026-12-23",
-      "value": 1338.69639,
-      "previous_date": "2026-12-22",
-      "previous_value": 1338.87746,
-      "change_previous": -0.18107,
+      "observation_date": "2026-12-24",
+      "value": 1334.75456,
+      "previous_date": "2026-12-23",
+      "previous_value": 1338.69639,
+      "change_previous": -3.94183,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-16",
-      "five_observation_change": -12.80773,
-      "five_observation_pct": -0.9477
+      "five_observation_reference_date": "2026-12-17",
+      "five_observation_change": -9.82578,
+      "five_observation_pct": -0.7308
     },
     {
       "series_id": "EUR_USD_ECB",
@@ -270,15 +270,15 @@
       "frequency": "daily",
       "unit": "USD/EUR",
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
-      "observation_date": "2026-12-23",
-      "value": 1.0678,
-      "previous_date": "2026-12-22",
-      "previous_value": 1.069,
-      "change_previous": -0.0012,
+      "observation_date": "2026-12-24",
+      "value": 1.0695,
+      "previous_date": "2026-12-23",
+      "previous_value": 1.0678,
+      "change_previous": 0.0017,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-16",
-      "five_observation_change": -0.0026,
-      "five_observation_pct": -0.2429
+      "five_observation_reference_date": "2026-12-17",
+      "five_observation_change": -0.0016,
+      "five_observation_pct": -0.1494
     },
     {
       "series_id": "EFFR",
@@ -286,13 +286,13 @@
       "frequency": "daily",
       "unit": "%",
       "source_url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/120.json",
-      "observation_date": "2026-12-22",
+      "observation_date": "2026-12-23",
       "value": 4.14,
-      "previous_date": "2026-12-21",
+      "previous_date": "2026-12-22",
       "previous_value": 4.14,
       "change_previous": 0.0,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-15",
+      "five_observation_reference_date": "2026-12-16",
       "five_observation_change": 0.0,
       "five_observation_pct": 0.0
     },
@@ -302,15 +302,15 @@
       "frequency": "daily",
       "unit": "%",
       "source_url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/120.json",
-      "observation_date": "2026-12-22",
-      "value": 4.17,
-      "previous_date": "2026-12-21",
+      "observation_date": "2026-12-23",
+      "value": 4.19,
+      "previous_date": "2026-12-22",
       "previous_value": 4.17,
-      "change_previous": 0.0,
+      "change_previous": 0.02,
       "status": "ok",
-      "five_observation_reference_date": "2026-12-15",
-      "five_observation_change": -0.03,
-      "five_observation_pct": -0.7143
+      "five_observation_reference_date": "2026-12-16",
+      "five_observation_change": 0.01,
+      "five_observation_pct": 0.2392
     },
     {
       "series_id": "JOLTS_OPENINGS",
@@ -392,8 +392,8 @@
     {
       "indicator": "VIX",
       "title": "VIX 단기 변동성 확대",
-      "evidence": "-8.09",
-      "period": "2026-12-16 to 2026-12-23",
+      "evidence": "-5.56",
+      "period": "2026-12-17 to 2026-12-24",
       "conditional_interpretation": "증시 옵션시장의 위험회피가 커질 수 있으나 단기 이벤트의 영향일 수도 있음",
       "independently_verify": "신용시장과 시장 폭·증시 추세를 함께 확인"
     },
