@@ -4072,8 +4072,8 @@
       "result": "pending"
     }
   ],
-  "generated_at_utc": "2026-12-25T03:16:08.478764+00:00",
-  "new_daily_lock_created": true,
+  "generated_at_utc": "2026-12-26T03:13:36.773703+00:00",
+  "new_daily_lock_created": false,
   "locked_current_us_date": "2026-12-24",
   "current_technical_candidate_entries": 1,
   "latest_verified_universe_fraction": 0.95467,
