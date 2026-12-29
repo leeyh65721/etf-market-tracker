@@ -1,13 +1,13 @@
 {
-  "asof": "2026-12-24",
-  "locked_sessions": 42,
-  "signal_count": 122,
+  "asof": "2026-12-28",
+  "locked_sessions": 43,
+  "signal_count": 123,
   "summaries": {
     "5": {
-      "signals": 122,
+      "signals": 123,
       "observed": 95,
-      "pending": 4,
-      "unverifiable": 23,
+      "pending": 2,
+      "unverifiable": 26,
       "outperformed_spy_count": 54,
       "observed_outperformance_fraction": 0.56842,
       "mean_excess_pp": -0.43148,
@@ -15,9 +15,9 @@
       "assessment": "exploratory_only"
     },
     "10": {
-      "signals": 122,
+      "signals": 123,
       "observed": 106,
-      "pending": 4,
+      "pending": 5,
       "unverifiable": 12,
       "outperformed_spy_count": 57,
       "observed_outperformance_fraction": 0.53774,
@@ -26,9 +26,9 @@
       "assessment": "exploratory_only"
     },
     "20": {
-      "signals": 122,
+      "signals": 123,
       "observed": 73,
-      "pending": 32,
+      "pending": 33,
       "unverifiable": 17,
       "outperformed_spy_count": 48,
       "observed_outperformance_fraction": 0.65753,
@@ -3981,7 +3981,7 @@
       "sessions_held": 5,
       "reference_entry_day": "2026-12-18",
       "reference_exit_day": "2026-12-28",
-      "result": "pending"
+      "result": "missing_exact_session_snapshot"
     },
     {
       "signal_day": "2026-12-17",
@@ -4005,7 +4005,7 @@
       "sessions_held": 5,
       "reference_entry_day": "2026-12-18",
       "reference_exit_day": "2026-12-28",
-      "result": "pending"
+      "result": "missing_exact_session_snapshot"
     },
     {
       "signal_day": "2026-12-17",
@@ -4029,7 +4029,7 @@
       "sessions_held": 5,
       "reference_entry_day": "2026-12-18",
       "reference_exit_day": "2026-12-28",
-      "result": "pending"
+      "result": "missing_exact_session_snapshot"
     },
     {
       "signal_day": "2026-12-17",
@@ -4070,14 +4070,38 @@
       "reference_entry_day": "2026-12-28",
       "reference_exit_day": "2027-01-27",
       "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-28",
+      "ticker": "REMX",
+      "sessions_held": 5,
+      "reference_entry_day": "2026-12-29",
+      "reference_exit_day": "2027-01-06",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-28",
+      "ticker": "REMX",
+      "sessions_held": 10,
+      "reference_entry_day": "2026-12-29",
+      "reference_exit_day": "2027-01-13",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-28",
+      "ticker": "REMX",
+      "sessions_held": 20,
+      "reference_entry_day": "2026-12-29",
+      "reference_exit_day": "2027-01-28",
+      "result": "pending"
     }
   ],
-  "generated_at_utc": "2026-12-26T03:13:36.773703+00:00",
-  "new_daily_lock_created": false,
-  "locked_current_us_date": "2026-12-24",
+  "generated_at_utc": "2026-12-29T04:48:49.997041+00:00",
+  "new_daily_lock_created": true,
+  "locked_current_us_date": "2026-12-28",
   "current_technical_candidate_entries": 1,
   "latest_verified_universe_fraction": 0.95467,
-  "last_expected_closed_us_session": "2026-12-24",
+  "last_expected_closed_us_session": "2026-12-28",
   "warnings": [],
   "status": "OK",
   "interpretation": "Audit of technical-screen transitions ONLY, not ChatGPT ETF buy/hold recommendations. Next-session-close to subsequent-close is an observation proxy, NOT a tradable fill. The Yahoo auto-adjusted closes in separate frozen downloads may be revised around distributions, splits and provider corrections. Do not claim total-return accuracy, causality, live execution, or strategy superiority. No fees, FX or slippage included. A prospective sample of 30+ observations is exploratory, not proof."
