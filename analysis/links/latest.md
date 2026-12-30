@@ -1,8 +1,8 @@
-# 경제지표 관측과 ETF 시장 움직임 — 2026-12-28 미국장
+# 경제지표 관측과 ETF 시장 움직임 — 2026-12-29 미국장
 
 > **단순 동시 관측 표. 인과관계·예측력·매수신호가 아님.**
-- 작성(UTC): 2026-12-29T04:51:04.484724+00:00
-- ETF 가격 관측일: 2026-12-24 → 2026-12-28
+- 작성(UTC): 2026-12-30T03:38:48.496219+00:00
+- ETF 가격 관측일: 2026-12-28 → 2026-12-29
 - 검증된 대표 ETF 종가 쌍: 17/17
 - 거시지표 관측 기간과 실제 발표 시각은 다를 수 있음. 경제지표가 ETF를 움직였다고 단정하지 않음.
 
@@ -10,38 +10,38 @@
 
 |ETF|시장 노출|가격 변화(%)|SPY 대비(pp)|데이터 상태|
 |---|---|---:|---:|---|
-|SPY|미국 대형주 기준|-0.223%|+0.000pp|observed|
-|SOXX|반도체|+0.600%|+0.823pp|observed|
-|XLK|기술|-0.131%|+0.092pp|observed|
-|XLE|에너지|+0.354%|+0.577pp|observed|
-|XLF|금융|-0.214%|+0.009pp|observed|
-|XLP|필수소비재|+0.315%|+0.537pp|observed|
-|XLV|헬스케어|-0.072%|+0.151pp|observed|
-|XLI|산업재|+0.000%|+0.223pp|observed|
-|XLU|유틸리티|-0.137%|+0.086pp|observed|
-|XLY|경기소비재|-0.420%|-0.197pp|observed|
-|XLB|소재|+0.281%|+0.504pp|observed|
-|XLC|커뮤니케이션서비스|-0.873%|-0.650pp|observed|
-|IWM|중소형주|-0.321%|-0.098pp|observed|
-|TLT|장기 국채|+0.000%|+0.223pp|observed|
-|IEF|중기 국채|-0.011%|+0.212pp|observed|
-|HYG|하이일드 채권 ETF|-0.105%|+0.118pp|observed|
-|LQD|우량 회사채 ETF|-0.117%|+0.106pp|observed|
+|SPY|미국 대형주 기준|-0.313%|+0.000pp|observed|
+|SOXX|반도체|-1.851%|-1.538pp|observed|
+|XLK|기술|-0.622%|-0.309pp|observed|
+|XLE|에너지|+1.300%|+1.613pp|observed|
+|XLF|금융|-0.018%|+0.295pp|observed|
+|XLP|필수소비재|-0.056%|+0.257pp|observed|
+|XLV|헬스케어|+0.199%|+0.511pp|observed|
+|XLI|산업재|-0.312%|+0.000pp|observed|
+|XLU|유틸리티|-0.092%|+0.221pp|observed|
+|XLY|경기소비재|-0.076%|+0.237pp|observed|
+|XLB|소재|+0.221%|+0.533pp|observed|
+|XLC|커뮤니케이션서비스|-0.838%|-0.525pp|observed|
+|IWM|중소형주|-0.236%|+0.077pp|observed|
+|TLT|장기 국채|-0.276%|+0.037pp|observed|
+|IEF|중기 국채|-0.232%|+0.081pp|observed|
+|HYG|하이일드 채권 ETF|-0.013%|+0.300pp|observed|
+|LQD|우량 회사채 ETF|-0.136%|+0.177pp|observed|
 
 ## 공식 수집 거시지표 — 각 지표의 자체 관측 시차
 
 |지표|최근 관측일|측정값|전 관측 변화|같은 시장일 관측?|출처|
 |---|---|---:|---:|---|---|
-|T2Y|2026-12-28|4.85 %|+0 %|예(발표시각 미확인)|[기관](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv)|
-|T10Y|2026-12-28|5.04 %|+0 %|예(발표시각 미확인)|[기관](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv)|
-|T10Y_REAL|2026-12-28|2.87 %|+0 %|예(발표시각 미확인)|[기관](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv)|
-|T10Y2Y|2026-12-28|0.19 %p|+0 %p|예(발표시각 미확인)|[기관](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv)|
-|VIX|2026-12-28|15.43 index|+0.61 index|예(발표시각 미확인)|[기관](https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)|
-|VVIX|2026-12-28|78.61 index|-0.51 index|예(발표시각 미확인)|[기관](https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv)|
+|T2Y|2026-12-29|4.85 %|+0 %|예(발표시각 미확인)|[기관](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv)|
+|T10Y|2026-12-29|5.07 %|+0.03 %|예(발표시각 미확인)|[기관](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv)|
+|T10Y_REAL|2026-12-29|2.89 %|+0.02 %|예(발표시각 미확인)|[기관](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv)|
+|T10Y2Y|2026-12-29|0.22 %p|+0.03 %p|예(발표시각 미확인)|[기관](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv)|
+|VIX|2026-12-29|15.55 index|+0.12 index|예(발표시각 미확인)|[기관](https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)|
+|VVIX|2026-12-29|81 index|+2.39 index|예(발표시각 미확인)|[기관](https://cdn.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv)|
 |WTI|2026-12-22|86.64 USD/barrel|+2.17 USD/barrel|아니오|[기관](https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls)|
 |BRENT|2026-12-22|93.05 USD/barrel|+1.04 USD/barrel|아니오|[기관](https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls)|
-|EFFR|2026-12-24|4.14 %|+0 %|아니오|[기관](https://markets.newyorkfed.org/api/rates/unsecured/effr/last/120.json)|
-|SOFR|2026-12-24|4.22 %|+0.03 %|아니오|[기관](https://markets.newyorkfed.org/api/rates/secured/sofr/last/120.json)|
+|EFFR|2026-12-28|4.14 %|+0 %|아니오|[기관](https://markets.newyorkfed.org/api/rates/unsecured/effr/last/120.json)|
+|SOFR|2026-12-28|4.22 %|+0 %|아니오|[기관](https://markets.newyorkfed.org/api/rates/secured/sofr/last/120.json)|
 |CPI_HEADLINE|2026-11-01|337.196 index|-0.28 index|아니오|[기관](https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SA0)|
 |CPI_CORE|2026-11-01|340.732 index|+0.832 index|아니오|[기관](https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SA0L1E)|
 |PPI_FD|2026-11-01|159.184 index|-0.739 index|아니오|[기관](https://api.bls.gov/publicAPI/v2/timeseries/data/WPUFD4)|
@@ -53,12 +53,12 @@
 |RETAIL_SALES|2026-11-01|6.2 % m/m|비교 원자료 없음|아니오|[기관](https://www.census.gov/retail/sales.html)|
 |DURABLE_NEW_ORDERS|2026-11-01|-1.6 % m/m|비교 원자료 없음|아니오|[기관](https://www.census.gov/manufacturing/m3/adv/current/index.html)|
 |REAL_GDP|2026-07-01|4.3 % q/q annualized|비교 원자료 없음|아니오|[기관](https://www.bea.gov/data/gdp/gross-domestic-product)|
-|SP500_BREADTH|2026-12-28|49.3042 % constituents up|비교 원자료 없음|예(발표시각 미확인)|[기관](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies)|
+|SP500_BREADTH|2026-12-29|41.1531 % constituents up|비교 원자료 없음|예(발표시각 미확인)|[기관](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies)|
 |AVG_WEEKLY_HOURS|2026-11-01|34.4 hours|+0 hours|아니오|[기관](https://api.bls.gov/publicAPI/v2/timeseries/data/CES0500000002)|
 |CPI_SHELTER|2026-11-01|434.992 index|+1.768 index|아니오|[기관](https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SAH1)|
-|EUR_USD_ECB|2026-12-28|1.0677 USD/EUR|-0.0018 USD/EUR|예(발표시각 미확인)|[기관](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml)|
+|EUR_USD_ECB|2026-12-29|1.0662 USD/EUR|-0.0015 USD/EUR|예(발표시각 미확인)|[기관](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml)|
 |LFPR|2026-11-01|61.8 %|-0.1 %|아니오|[기관](https://api.bls.gov/publicAPI/v2/timeseries/data/LNS11300000)|
-|USD_KRW_ECB|2026-12-28|1339.4 KRW/USD|+4.64789 KRW/USD|예(발표시각 미확인)|[기관](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml)|
+|USD_KRW_ECB|2026-12-29|1331.27 KRW/USD|-8.13252 KRW/USD|예(발표시각 미확인)|[기관](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml)|
 
 ## 자료 품질 및 해석 범위
 

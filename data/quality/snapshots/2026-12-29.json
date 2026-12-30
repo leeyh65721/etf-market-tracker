@@ -1,0 +1,2105 @@
+{
+  "schema": "etf_screen_freeze_v1",
+  "us_market_date": "2026-12-29",
+  "first_published_scan_generated_at_utc": "2026-12-30T03:37:22.062888+00:00",
+  "source": "Unofficial Yahoo Finance via yfinance (best effort, delayed or incomplete)",
+  "universe_count": 353,
+  "verified_count": 337,
+  "tickers": {
+    "BUG": {
+      "close_usd": 62.95,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 17.434
+    },
+    "HACK": {
+      "close_usd": 156.25,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 16.388
+    },
+    "CIBR": {
+      "close_usd": 120.64,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 14.743
+    },
+    "IHAK": {
+      "close_usd": 85.68,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 14.002
+    },
+    "BOAT": {
+      "close_usd": 53.25,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 10.436
+    },
+    "SEA": {
+      "close_usd": 19.61,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 8.514
+    },
+    "FITE": {
+      "close_usd": 118.98,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 8.131
+    },
+    "SKYY": {
+      "close_usd": 162.48,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 7.965
+    },
+    "SHLD": {
+      "close_usd": 66.41,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 7.943
+    },
+    "XTL": {
+      "close_usd": 198.84,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 7.822
+    },
+    "RCD": {
+      "close_usd": 18.99,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 7.363
+    },
+    "CHAT": {
+      "close_usd": 73.44,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 7.219
+    },
+    "ARKW": {
+      "close_usd": 146.84,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 7.045
+    },
+    "IETC": {
+      "close_usd": 100.37,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 6.949
+    },
+    "XLC": {
+      "close_usd": 116.02,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 6.643
+    },
+    "MLPX": {
+      "close_usd": 75.63,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 6.595
+    },
+    "REMX": {
+      "close_usd": 47.34,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 6.499
+    },
+    "IGV": {
+      "close_usd": 104.66,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.959
+    },
+    "ARKK": {
+      "close_usd": 75.56,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.898
+    },
+    "ITA": {
+      "close_usd": 75.04,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.838
+    },
+    "MTUM": {
+      "close_usd": 67.47,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 5.797
+    },
+    "RNRG": {
+      "close_usd": 31.75,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 5.792
+    },
+    "XAR": {
+      "close_usd": 237.35,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.742
+    },
+    "PPA": {
+      "close_usd": 166.99,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.739
+    },
+    "CLOU": {
+      "close_usd": 27.3,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 5.605
+    },
+    "AMLP": {
+      "close_usd": 51.67,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.444
+    },
+    "MLPA": {
+      "close_usd": 53.16,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.251
+    },
+    "XNTK": {
+      "close_usd": 319.43,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.205
+    },
+    "FAN": {
+      "close_usd": 21.93,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 5.105
+    },
+    "AIQ": {
+      "close_usd": 58.93,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.081
+    },
+    "XLE": {
+      "close_usd": 63.11,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.067
+    },
+    "ROBO": {
+      "close_usd": 71.44,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 5.029
+    },
+    "IYE": {
+      "close_usd": 66.38,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.992
+    },
+    "IGM": {
+      "close_usd": 147.85,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.987
+    },
+    "FENY": {
+      "close_usd": 34.4,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.983
+    },
+    "VDE": {
+      "close_usd": 174.56,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.981
+    },
+    "QCLN": {
+      "close_usd": 43.21,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 4.906
+    },
+    "ARKX": {
+      "close_usd": 28.85,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.793
+    },
+    "GRID": {
+      "close_usd": 160.55,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.728
+    },
+    "WCLD": {
+      "close_usd": 43.35,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.703
+    },
+    "XT": {
+      "close_usd": 71.71,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.594
+    },
+    "ACES": {
+      "close_usd": 25.47,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 4.544
+    },
+    "DXJ": {
+      "close_usd": 58.69,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 4.513
+    },
+    "XES": {
+      "close_usd": 100.01,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.452
+    },
+    "UFO": {
+      "close_usd": 40.83,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.446
+    },
+    "BUYZ": {
+      "close_usd": 36.545,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 4.412
+    },
+    "TUR": {
+      "close_usd": 28.73,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 4.341
+    },
+    "IWP": {
+      "close_usd": 131.35,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 4.332
+    },
+    "XLRE": {
+      "close_usd": 44.87,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.246
+    },
+    "HERO": {
+      "close_usd": 29.854,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 4.225
+    },
+    "BETZ": {
+      "close_usd": 16.184,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 4.116
+    },
+    "GAMR": {
+      "close_usd": 97.43,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 4.09
+    },
+    "QQQ": {
+      "close_usd": 674.72,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 4.058
+    },
+    "QQQM": {
+      "close_usd": 277.83,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 4.057
+    },
+    "ROBT": {
+      "close_usd": 53.62,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 4.049
+    },
+    "SCHH": {
+      "close_usd": 23.88,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 4.044
+    },
+    "IYR": {
+      "close_usd": 103.18,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.99
+    },
+    "XLI": {
+      "close_usd": 169.13,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.964
+    },
+    "VNQ": {
+      "close_usd": 97.44,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.964
+    },
+    "IFRA": {
+      "close_usd": 58.22,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.868
+    },
+    "BOTZ": {
+      "close_usd": 31.36,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.86
+    },
+    "VIS": {
+      "close_usd": 324.16,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.811
+    },
+    "USRT": {
+      "close_usd": 65.9,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.802
+    },
+    "BBH": {
+      "close_usd": 264.15,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 3.793
+    },
+    "PTH": {
+      "close_usd": 61.24,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 3.763
+    },
+    "SCHG": {
+      "close_usd": 33.44,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.754
+    },
+    "NFRA": {
+      "close_usd": 65.53,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 3.741
+    },
+    "REET": {
+      "close_usd": 27.06,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.739
+    },
+    "PAVE": {
+      "close_usd": 53.36,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.736
+    },
+    "IYJ": {
+      "close_usd": 160.34,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.681
+    },
+    "FIDU": {
+      "close_usd": 89.72,
+      "screen": "candidate",
+      "liquid": true,
+      "score": 3.674
+    },
+    "VUG": {
+      "close_usd": 82.82,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.612
+    },
+    "EWI": {
+      "close_usd": 55.63,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.474
+    },
+    "USMV": {
+      "close_usd": 103.36,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.425
+    },
+    "ESPO": {
+      "close_usd": 104.41,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 3.363
+    },
+    "VNQI": {
+      "close_usd": 41.99,
+      "screen": "watch",
+      "liquid": true,
+      "score": 3.356
+    },
+    "HDV": {
+      "close_usd": 30.58,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.306
+    },
+    "VBK": {
+      "close_usd": 327.92,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.298
+    },
+    "VV": {
+      "close_usd": 339.96,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.273
+    },
+    "VO": {
+      "close_usd": 81.05,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.268
+    },
+    "SCHX": {
+      "close_usd": 29.02,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.219
+    },
+    "SPY": {
+      "close_usd": 736.27,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.196
+    },
+    "VYM": {
+      "close_usd": 161.46,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.18
+    },
+    "VOO": {
+      "close_usd": 676.87,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.167
+    },
+    "IVV": {
+      "close_usd": 738.94,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.161
+    },
+    "GINN": {
+      "close_usd": 78.432,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 3.159
+    },
+    "VONE": {
+      "close_usd": 333.79,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.156
+    },
+    "IWB": {
+      "close_usd": 403.14,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.155
+    },
+    "ITOT": {
+      "close_usd": 160.65,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.094
+    },
+    "VPU": {
+      "close_usd": 188.23,
+      "screen": "watch",
+      "liquid": true,
+      "score": 3.091
+    },
+    "SCHB": {
+      "close_usd": 28.34,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.082
+    },
+    "VTI": {
+      "close_usd": 362.76,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 3.078
+    },
+    "XLU": {
+      "close_usd": 43.59,
+      "screen": "watch",
+      "liquid": true,
+      "score": 3.064
+    },
+    "VIG": {
+      "close_usd": 245.28,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.887
+    },
+    "XHS": {
+      "close_usd": 142.72,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 2.858
+    },
+    "VTV": {
+      "close_usd": 223.08,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.85
+    },
+    "ONLN": {
+      "close_usd": 56.85,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 2.848
+    },
+    "SCHV": {
+      "close_usd": 34.03,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.813
+    },
+    "PPLT": {
+      "close_usd": 12.49,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.765
+    },
+    "HTEC": {
+      "close_usd": 44.44,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 2.677
+    },
+    "IVE": {
+      "close_usd": 236.9,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.675
+    },
+    "HYG": {
+      "close_usd": 76.28,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.657
+    },
+    "JNK": {
+      "close_usd": 91.33,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.645
+    },
+    "VONV": {
+      "close_usd": 112.4,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.643
+    },
+    "IWD": {
+      "close_usd": 255.89,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.639
+    },
+    "DGRO": {
+      "close_usd": 79.53,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.634
+    },
+    "IWR": {
+      "close_usd": 108.4,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.627
+    },
+    "RSP": {
+      "close_usd": 217.38,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.61
+    },
+    "VXF": {
+      "close_usd": 226.51,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.605
+    },
+    "IUSV": {
+      "close_usd": 114.27,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.538
+    },
+    "TFLO": {
+      "close_usd": 50.49,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.487
+    },
+    "SGOV": {
+      "close_usd": 100.39,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.484
+    },
+    "BIL": {
+      "close_usd": 91.35,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.481
+    },
+    "MORT": {
+      "close_usd": 7.08,
+      "screen": "watch",
+      "liquid": true,
+      "score": 2.48
+    },
+    "SHV": {
+      "close_usd": 109.98,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.477
+    },
+    "USFR": {
+      "close_usd": 50.35,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.46
+    },
+    "XSW": {
+      "close_usd": 205.06,
+      "screen": "watch",
+      "liquid": true,
+      "score": 2.444
+    },
+    "REM": {
+      "close_usd": 15.82,
+      "screen": "watch",
+      "liquid": true,
+      "score": 2.437
+    },
+    "WTAI": {
+      "close_usd": 32.48,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 2.42
+    },
+    "IBB": {
+      "close_usd": 220.34,
+      "screen": "watch",
+      "liquid": true,
+      "score": 2.404
+    },
+    "SCHO": {
+      "close_usd": 23.84,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.369
+    },
+    "SHY": {
+      "close_usd": 81.11,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.317
+    },
+    "STIP": {
+      "close_usd": 99.19,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 2.303
+    },
+    "PJP": {
+      "close_usd": 130.25,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 2.131
+    },
+    "PXI": {
+      "close_usd": 58.02,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 2.131
+    },
+    "IYC": {
+      "close_usd": 104.01,
+      "screen": "watch",
+      "liquid": true,
+      "score": 2.017
+    },
+    "XLY": {
+      "close_usd": 118.42,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.982
+    },
+    "XHE": {
+      "close_usd": 94.91,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.948
+    },
+    "ARKG": {
+      "close_usd": 45.27,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.889
+    },
+    "XPH": {
+      "close_usd": 67.2,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.77
+    },
+    "THNQ": {
+      "close_usd": 80.33,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.699
+    },
+    "SMHX": {
+      "close_usd": 48.376,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 1.624
+    },
+    "NLR": {
+      "close_usd": 84.1,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.591
+    },
+    "ARKF": {
+      "close_usd": 40.84,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.546
+    },
+    "SOYB": {
+      "close_usd": 26.46,
+      "screen": "excluded_complex",
+      "liquid": false,
+      "score": 1.414
+    },
+    "TAN": {
+      "close_usd": 38.64,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.396
+    },
+    "XME": {
+      "close_usd": 90.1,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.342
+    },
+    "QTEC": {
+      "close_usd": 276.82,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.31
+    },
+    "OIH": {
+      "close_usd": 355.27,
+      "screen": "watch",
+      "liquid": true,
+      "score": 1.007
+    },
+    "ARKQ": {
+      "close_usd": 105.24,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.966
+    },
+    "PALL": {
+      "close_usd": 16.64,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 0.897
+    },
+    "XLK": {
+      "close_usd": 166.3,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.881
+    },
+    "IWF": {
+      "close_usd": 112.96,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 0.846
+    },
+    "URA": {
+      "close_usd": 30.13,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.806
+    },
+    "VONG": {
+      "close_usd": 116.29,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 0.758
+    },
+    "IEZ": {
+      "close_usd": 24.81,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.661
+    },
+    "EWY": {
+      "close_usd": 124.86,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 0.63
+    },
+    "QTUM": {
+      "close_usd": 126.54,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.61
+    },
+    "IHF": {
+      "close_usd": 56.93,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.599
+    },
+    "IVW": {
+      "close_usd": 128.96,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 0.537
+    },
+    "IUSG": {
+      "close_usd": 176.36,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 0.519
+    },
+    "KOMP": {
+      "close_usd": 59.52,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.503
+    },
+    "CNRG": {
+      "close_usd": 73.14,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 0.501
+    },
+    "HYDR": {
+      "close_usd": 32.341,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 0.447
+    },
+    "AVDV": {
+      "close_usd": 101.69,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 0.416
+    },
+    "BATT": {
+      "close_usd": 11.52,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 0.399
+    },
+    "VGT": {
+      "close_usd": 108.15,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.399
+    },
+    "EWC": {
+      "close_usd": 57.95,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 0.372
+    },
+    "FTEC": {
+      "close_usd": 257.67,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.336
+    },
+    "SOXQ": {
+      "close_usd": 75.86,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.289
+    },
+    "EWG": {
+      "close_usd": 40.76,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": 0.186
+    },
+    "XSD": {
+      "close_usd": 423.52,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.156
+    },
+    "PXE": {
+      "close_usd": 37.09,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": 0.118
+    },
+    "IXN": {
+      "close_usd": 120.62,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.098
+    },
+    "IYW": {
+      "close_usd": 224.2,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.073
+    },
+    "SOXX": {
+      "close_usd": 139.97,
+      "screen": "watch",
+      "liquid": true,
+      "score": 0.034
+    },
+    "DTEC": {
+      "close_usd": 49.934,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -0.009
+    },
+    "PRNT": {
+      "close_usd": 22.59,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -0.037
+    },
+    "XOP": {
+      "close_usd": 167.0,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.048
+    },
+    "EWJ": {
+      "close_usd": 89.66,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.101
+    },
+    "ACWI": {
+      "close_usd": 150.9,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.109
+    },
+    "FTXL": {
+      "close_usd": 191.5,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.199
+    },
+    "ICLN": {
+      "close_usd": 14.87,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.217
+    },
+    "DGRW": {
+      "close_usd": 94.98,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.256
+    },
+    "FUTY": {
+      "close_usd": 56.19,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.282
+    },
+    "PBW": {
+      "close_usd": 22.41,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -0.301
+    },
+    "DFAX": {
+      "close_usd": 34.32,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.304
+    },
+    "IDRV": {
+      "close_usd": 28.66,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.305
+    },
+    "EFA": {
+      "close_usd": 99.9,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.325
+    },
+    "EWU": {
+      "close_usd": 46.14,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.339
+    },
+    "SCHY": {
+      "close_usd": 32.3,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.356
+    },
+    "EWH": {
+      "close_usd": 22.1,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.357
+    },
+    "EBIZ": {
+      "close_usd": 28.303,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -0.365
+    },
+    "EWA": {
+      "close_usd": 27.14,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.384
+    },
+    "PICK": {
+      "close_usd": 49.29,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.393
+    },
+    "DRIV": {
+      "close_usd": 27.3,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -0.395
+    },
+    "QUAL": {
+      "close_usd": 54.43,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.447
+    },
+    "ROKT": {
+      "close_usd": 99.16,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -0.466
+    },
+    "URNJ": {
+      "close_usd": 14.87,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.495
+    },
+    "PSI": {
+      "close_usd": 104.92,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.539
+    },
+    "VYMI": {
+      "close_usd": 97.19,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.57
+    },
+    "XLV": {
+      "close_usd": 181.71,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.573
+    },
+    "IYK": {
+      "close_usd": 77.76,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.577
+    },
+    "DIA": {
+      "close_usd": 503.8,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.582
+    },
+    "VT": {
+      "close_usd": 150.06,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.598
+    },
+    "SCHD": {
+      "close_usd": 34.97,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.618
+    },
+    "IYH": {
+      "close_usd": 76.31,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.636
+    },
+    "VIGI": {
+      "close_usd": 96.65,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.648
+    },
+    "IAI": {
+      "close_usd": 172.01,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.656
+    },
+    "VHT": {
+      "close_usd": 336.85,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.671
+    },
+    "FXI": {
+      "close_usd": 31.21,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.694
+    },
+    "DFEV": {
+      "close_usd": 36.88,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.762
+    },
+    "MOTO": {
+      "close_usd": 53.799,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -0.779
+    },
+    "RTH": {
+      "close_usd": 278.67,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -0.787
+    },
+    "VGSH": {
+      "close_usd": 57.5,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.816
+    },
+    "SBIO": {
+      "close_usd": 56.4,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -0.844
+    },
+    "SCHM": {
+      "close_usd": 34.33,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.86
+    },
+    "VCSH": {
+      "close_usd": 77.13,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.863
+    },
+    "IWS": {
+      "close_usd": 166.88,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.881
+    },
+    "AGG": {
+      "close_usd": 95.24,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.895
+    },
+    "VB": {
+      "close_usd": 284.38,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.896
+    },
+    "SCHR": {
+      "close_usd": 23.88,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.919
+    },
+    "LQD": {
+      "close_usd": 102.78,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.921
+    },
+    "FHLC": {
+      "close_usd": 87.15,
+      "screen": "watch",
+      "liquid": true,
+      "score": -0.922
+    },
+    "GOVT": {
+      "close_usd": 22.03,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.936
+    },
+    "EWW": {
+      "close_usd": 71.18,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -0.963
+    },
+    "XLF": {
+      "close_usd": 55.97,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.004
+    },
+    "IYG": {
+      "close_usd": 92.68,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.041
+    },
+    "VEA": {
+      "close_usd": 66.0,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.046
+    },
+    "IEF": {
+      "close_usd": 90.51,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.06
+    },
+    "BND": {
+      "close_usd": 70.66,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.064
+    },
+    "VGIT": {
+      "close_usd": 57.09,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.065
+    },
+    "VCIT": {
+      "close_usd": 78.62,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.072
+    },
+    "IYM": {
+      "close_usd": 171.42,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.085
+    },
+    "IHI": {
+      "close_usd": 56.99,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.086
+    },
+    "IJH": {
+      "close_usd": 71.56,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.111
+    },
+    "SPMD": {
+      "close_usd": 62.74,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.119
+    },
+    "TIP": {
+      "close_usd": 104.04,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.142
+    },
+    "MDY": {
+      "close_usd": 653.49,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.148
+    },
+    "SDY": {
+      "close_usd": 159.71,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.151
+    },
+    "MUB": {
+      "close_usd": 102.37,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.172
+    },
+    "CGW": {
+      "close_usd": 60.79,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -1.176
+    },
+    "IWO": {
+      "close_usd": 344.82,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.209
+    },
+    "PKB": {
+      "close_usd": 87.02,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -1.222
+    },
+    "EMQQ": {
+      "close_usd": 29.79,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -1.254
+    },
+    "SPLV": {
+      "close_usd": 76.26,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.288
+    },
+    "EWP": {
+      "close_usd": 55.58,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.311
+    },
+    "IYT": {
+      "close_usd": 80.35,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.353
+    },
+    "XLP": {
+      "close_usd": 89.24,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.4
+    },
+    "URNM": {
+      "close_usd": 37.03,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.401
+    },
+    "VCR": {
+      "close_usd": 391.09,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.405
+    },
+    "FDIS": {
+      "close_usd": 101.64,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.406
+    },
+    "BNDX": {
+      "close_usd": 46.89,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.428
+    },
+    "VDC": {
+      "close_usd": 243.78,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.456
+    },
+    "VTIP": {
+      "close_usd": 47.99,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.457
+    },
+    "FSTA": {
+      "close_usd": 56.87,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.486
+    },
+    "KARS": {
+      "close_usd": 23.65,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -1.495
+    },
+    "SMH": {
+      "close_usd": 444.03,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.506
+    },
+    "NOBL": {
+      "close_usd": 58.91,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.525
+    },
+    "MXI": {
+      "close_usd": 100.82,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.531
+    },
+    "SPTL": {
+      "close_usd": 24.36,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.538
+    },
+    "MCHI": {
+      "close_usd": 46.63,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.563
+    },
+    "AWAY": {
+      "close_usd": 16.14,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -1.589
+    },
+    "AVEM": {
+      "close_usd": 80.35,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.609
+    },
+    "EEM": {
+      "close_usd": 56.73,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.626
+    },
+    "TLT": {
+      "close_usd": 79.45,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.634
+    },
+    "BLOK": {
+      "close_usd": 44.37,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.634
+    },
+    "GNOM": {
+      "close_usd": 62.49,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -1.655
+    },
+    "VAW": {
+      "close_usd": 218.78,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.662
+    },
+    "EZA": {
+      "close_usd": 60.01,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.676
+    },
+    "XLB": {
+      "close_usd": 49.98,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.701
+    },
+    "VGLT": {
+      "close_usd": 51.15,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.706
+    },
+    "IYF": {
+      "close_usd": 127.22,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.723
+    },
+    "BOUT": {
+      "close_usd": 38.269,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -1.724
+    },
+    "SCHA": {
+      "close_usd": 31.73,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.733
+    },
+    "VBR": {
+      "close_usd": 235.97,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.738
+    },
+    "XTN": {
+      "close_usd": 98.81,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.756
+    },
+    "BNO": {
+      "close_usd": 58.32,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -1.764
+    },
+    "GREK": {
+      "close_usd": 74.16,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.927
+    },
+    "LIT": {
+      "close_usd": 54.79,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.934
+    },
+    "PHO": {
+      "close_usd": 75.67,
+      "screen": "watch",
+      "liquid": true,
+      "score": -1.935
+    },
+    "IWM": {
+      "close_usd": 266.58,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.943
+    },
+    "VTWO": {
+      "close_usd": 107.7,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -1.944
+    },
+    "IBUY": {
+      "close_usd": 67.36,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -2.075
+    },
+    "IJR": {
+      "close_usd": 133.75,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.107
+    },
+    "SMIN": {
+      "close_usd": 70.59,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.168
+    },
+    "IPAY": {
+      "close_usd": 47.49,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -2.198
+    },
+    "HAIL": {
+      "close_usd": 28.51,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -2.23
+    },
+    "JETS": {
+      "close_usd": 27.77,
+      "screen": "watch",
+      "liquid": true,
+      "score": -2.276
+    },
+    "KWEB": {
+      "close_usd": 21.68,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.372
+    },
+    "CORN": {
+      "close_usd": 16.96,
+      "screen": "excluded_complex",
+      "liquid": false,
+      "score": -2.398
+    },
+    "DAPP": {
+      "close_usd": 10.96,
+      "screen": "watch",
+      "liquid": true,
+      "score": -2.433
+    },
+    "FIW": {
+      "close_usd": 114.51,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -2.435
+    },
+    "CPER": {
+      "close_usd": 32.3,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -2.466
+    },
+    "COPX": {
+      "close_usd": 59.8,
+      "screen": "watch",
+      "liquid": true,
+      "score": -2.498
+    },
+    "INDA": {
+      "close_usd": 51.54,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.503
+    },
+    "XBI": {
+      "close_usd": 154.72,
+      "screen": "watch",
+      "liquid": true,
+      "score": -2.548
+    },
+    "IAK": {
+      "close_usd": 145.75,
+      "screen": "watch",
+      "liquid": true,
+      "score": -2.556
+    },
+    "IWN": {
+      "close_usd": 199.31,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.595
+    },
+    "FINX": {
+      "close_usd": 21.889,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -2.638
+    },
+    "BAR": {
+      "close_usd": 34.84,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.789
+    },
+    "VWO": {
+      "close_usd": 52.23,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.812
+    },
+    "KGRN": {
+      "close_usd": 19.81,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -2.835
+    },
+    "GLDM": {
+      "close_usd": 70.01,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.838
+    },
+    "SGOL": {
+      "close_usd": 33.68,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.839
+    },
+    "IAU": {
+      "close_usd": 66.5,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.839
+    },
+    "GLD": {
+      "close_usd": 324.24,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.868
+    },
+    "KIE": {
+      "close_usd": 62.2,
+      "screen": "watch",
+      "liquid": true,
+      "score": -2.891
+    },
+    "BITQ": {
+      "close_usd": 14.62,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -2.891
+    },
+    "EIDO": {
+      "close_usd": 10.08,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -2.928
+    },
+    "EWT": {
+      "close_usd": 76.59,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -3.0
+    },
+    "PDBC": {
+      "close_usd": 10.54,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -3.115
+    },
+    "SIL": {
+      "close_usd": 67.99,
+      "screen": "watch",
+      "liquid": true,
+      "score": -3.128
+    },
+    "AVUV": {
+      "close_usd": 113.15,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -3.158
+    },
+    "GDX": {
+      "close_usd": 75.25,
+      "screen": "watch",
+      "liquid": true,
+      "score": -3.167
+    },
+    "COMT": {
+      "close_usd": 20.91,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -3.187
+    },
+    "KCE": {
+      "close_usd": 144.37,
+      "screen": "watch",
+      "liquid": true,
+      "score": -3.269
+    },
+    "EWZ": {
+      "close_usd": 30.25,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -3.391
+    },
+    "USO": {
+      "close_usd": 133.13,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -3.441
+    },
+    "XRT": {
+      "close_usd": 84.99,
+      "screen": "watch",
+      "liquid": true,
+      "score": -3.451
+    },
+    "DBA": {
+      "close_usd": 25.45,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -3.524
+    },
+    "ETHA": {
+      "close_usd": 34.65,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -3.537
+    },
+    "FETH": {
+      "close_usd": 15.26,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -3.565
+    },
+    "GDXJ": {
+      "close_usd": 90.72,
+      "screen": "watch",
+      "liquid": true,
+      "score": -3.695
+    },
+    "GSG": {
+      "close_usd": 31.19,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -3.72
+    },
+    "IDNA": {
+      "close_usd": 38.51,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -3.746
+    },
+    "KBWB": {
+      "close_usd": 79.34,
+      "screen": "watch",
+      "liquid": true,
+      "score": -3.774
+    },
+    "SILJ": {
+      "close_usd": 20.1,
+      "screen": "watch",
+      "liquid": true,
+      "score": -3.956
+    },
+    "EPI": {
+      "close_usd": 42.73,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -4.151
+    },
+    "SIVR": {
+      "close_usd": 39.04,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -4.227
+    },
+    "VNM": {
+      "close_usd": 14.99,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -4.296
+    },
+    "SLV": {
+      "close_usd": 37.08,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -4.304
+    },
+    "DBC": {
+      "close_usd": 27.8,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -4.367
+    },
+    "HOMZ": {
+      "close_usd": 40.23,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -4.392
+    },
+    "WEAT": {
+      "close_usd": 20.06,
+      "screen": "excluded_complex",
+      "liquid": false,
+      "score": -4.465
+    },
+    "BBC": {
+      "close_usd": 41.988,
+      "screen": "excluded_illiquid",
+      "liquid": false,
+      "score": -4.541
+    },
+    "ASHR": {
+      "close_usd": 28.59,
+      "screen": "watch_non_sector",
+      "liquid": true,
+      "score": -4.799
+    },
+    "XHB": {
+      "close_usd": 95.21,
+      "screen": "watch",
+      "liquid": true,
+      "score": -4.983
+    },
+    "KBE": {
+      "close_usd": 57.22,
+      "screen": "watch",
+      "liquid": true,
+      "score": -5.787
+    },
+    "KRE": {
+      "close_usd": 61.18,
+      "screen": "watch",
+      "liquid": true,
+      "score": -6.653
+    },
+    "ITB": {
+      "close_usd": 84.06,
+      "screen": "watch",
+      "liquid": true,
+      "score": -7.741
+    },
+    "UNG": {
+      "close_usd": 9.06,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -7.948
+    },
+    "FBTC": {
+      "close_usd": 41.64,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -8.493
+    },
+    "IBIT": {
+      "close_usd": 27.11,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -8.494
+    },
+    "BITB": {
+      "close_usd": 25.97,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -8.552
+    },
+    "BITO": {
+      "close_usd": 12.65,
+      "screen": "excluded_complex",
+      "liquid": true,
+      "score": -8.589
+    },
+    "KRBN": {
+      "close_usd": 28.78,
+      "screen": "excluded_complex",
+      "liquid": false,
+      "score": -11.371
+    }
+  },
+  "new_technical_entries": [
+    {
+      "ticker": "FENY",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 34.4,
+      "initial_score": 4.983,
+      "previous_screen": "watch"
+    },
+    {
+      "ticker": "IFRA",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 58.22,
+      "initial_score": 3.868,
+      "previous_screen": "watch"
+    },
+    {
+      "ticker": "IYE",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 66.38,
+      "initial_score": 4.992,
+      "previous_screen": "watch"
+    },
+    {
+      "ticker": "REET",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 27.06,
+      "initial_score": 3.739,
+      "previous_screen": "watch"
+    },
+    {
+      "ticker": "SCHH",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 23.88,
+      "initial_score": 4.044,
+      "previous_screen": "watch"
+    },
+    {
+      "ticker": "USRT",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 65.9,
+      "initial_score": 3.802,
+      "previous_screen": "watch"
+    },
+    {
+      "ticker": "VDE",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 174.56,
+      "initial_score": 4.981,
+      "previous_screen": "watch"
+    },
+    {
+      "ticker": "VNQ",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 97.44,
+      "initial_score": 3.964,
+      "previous_screen": "watch"
+    },
+    {
+      "ticker": "XES",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 100.01,
+      "initial_score": 4.452,
+      "previous_screen": "watch"
+    },
+    {
+      "ticker": "XLE",
+      "entry_signal_date": "2026-12-29",
+      "first_published_close_usd": 63.11,
+      "initial_score": 5.067,
+      "previous_screen": "watch"
+    }
+  ],
+  "exclusion_note": "Technical candidate status is not analyst advice or a trade order."
+}

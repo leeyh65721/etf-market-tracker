@@ -1,6 +1,6 @@
 {
   "status": "OK",
-  "market_date": "2026-12-28",
+  "market_date": "2026-12-29",
   "source_macro_status": "ok",
   "requested": 22,
   "retrieved": 22,
@@ -45,8 +45,8 @@
   },
   "messages": [],
   "source_errors": {},
-  "macro_generated_at_utc": "2026-12-29T04:48:52.061046+00:00",
-  "technical_generated_at_utc": "2026-12-29T04:48:48.908104+00:00",
-  "checked_at_utc": "2026-12-29T04:48:52.155703+00:00",
+  "macro_generated_at_utc": "2026-12-30T03:37:25.375491+00:00",
+  "technical_generated_at_utc": "2026-12-30T03:37:22.062888+00:00",
+  "checked_at_utc": "2026-12-30T03:37:25.512488+00:00",
   "important_note": "Data collection health only; not a statement about market risk. Publication and revision lag still require verification."
 }
