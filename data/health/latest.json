@@ -1,8 +1,8 @@
 {
-  "us_market_date": "2026-12-29",
-  "github_run_id": "52672222525",
-  "expected_latest_closed_nyse_session": "2026-12-29",
-  "generated_at_utc": "2026-12-30T03:38:51.411654+00:00",
+  "us_market_date": "2026-12-30",
+  "github_run_id": "52896248963",
+  "expected_latest_closed_nyse_session": "2026-12-30",
+  "generated_at_utc": "2026-12-31T03:49:09.115938+00:00",
   "status": "ERROR",
   "counts": {
     "etf_verified": 337,
