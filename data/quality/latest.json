@@ -1,12 +1,12 @@
 {
-  "asof": "2026-12-30",
-  "locked_sessions": 45,
-  "signal_count": 136,
+  "asof": "2026-12-31",
+  "locked_sessions": 46,
+  "signal_count": 139,
   "summaries": {
     "5": {
-      "signals": 136,
+      "signals": 139,
       "observed": 95,
-      "pending": 15,
+      "pending": 18,
       "unverifiable": 26,
       "outperformed_spy_count": 54,
       "observed_outperformance_fraction": 0.56842,
@@ -15,9 +15,9 @@
       "assessment": "exploratory_only"
     },
     "10": {
-      "signals": 136,
+      "signals": 139,
       "observed": 106,
-      "pending": 18,
+      "pending": 21,
       "unverifiable": 12,
       "outperformed_spy_count": 57,
       "observed_outperformance_fraction": 0.53774,
@@ -26,9 +26,9 @@
       "assessment": "exploratory_only"
     },
     "20": {
-      "signals": 136,
+      "signals": 139,
       "observed": 78,
-      "pending": 36,
+      "pending": 39,
       "unverifiable": 22,
       "outperformed_spy_count": 48,
       "observed_outperformance_fraction": 0.61538,
@@ -4426,14 +4426,86 @@
       "reference_entry_day": "2026-12-31",
       "reference_exit_day": "2027-02-01",
       "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-31",
+      "ticker": "IDRV",
+      "sessions_held": 5,
+      "reference_entry_day": "2027-01-04",
+      "reference_exit_day": "2027-01-11",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-31",
+      "ticker": "IDRV",
+      "sessions_held": 10,
+      "reference_entry_day": "2027-01-04",
+      "reference_exit_day": "2027-01-19",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-31",
+      "ticker": "IDRV",
+      "sessions_held": 20,
+      "reference_entry_day": "2027-01-04",
+      "reference_exit_day": "2027-02-02",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-31",
+      "ticker": "IHI",
+      "sessions_held": 5,
+      "reference_entry_day": "2027-01-04",
+      "reference_exit_day": "2027-01-11",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-31",
+      "ticker": "IHI",
+      "sessions_held": 10,
+      "reference_entry_day": "2027-01-04",
+      "reference_exit_day": "2027-01-19",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-31",
+      "ticker": "IHI",
+      "sessions_held": 20,
+      "reference_entry_day": "2027-01-04",
+      "reference_exit_day": "2027-02-02",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-31",
+      "ticker": "XLE",
+      "sessions_held": 5,
+      "reference_entry_day": "2027-01-04",
+      "reference_exit_day": "2027-01-11",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-31",
+      "ticker": "XLE",
+      "sessions_held": 10,
+      "reference_entry_day": "2027-01-04",
+      "reference_exit_day": "2027-01-19",
+      "result": "pending"
+    },
+    {
+      "signal_day": "2026-12-31",
+      "ticker": "XLE",
+      "sessions_held": 20,
+      "reference_entry_day": "2027-01-04",
+      "reference_exit_day": "2027-02-02",
+      "result": "pending"
     }
   ],
-  "generated_at_utc": "2026-12-31T03:47:34.236959+00:00",
+  "generated_at_utc": "2027-01-01T03:54:36.065268+00:00",
   "new_daily_lock_created": true,
-  "locked_current_us_date": "2026-12-30",
+  "locked_current_us_date": "2026-12-31",
   "current_technical_candidate_entries": 3,
   "latest_verified_universe_fraction": 0.95467,
-  "last_expected_closed_us_session": "2026-12-30",
+  "last_expected_closed_us_session": "2026-12-31",
   "warnings": [],
   "status": "OK",
   "interpretation": "Audit of technical-screen transitions ONLY, not ChatGPT ETF buy/hold recommendations. Next-session-close to subsequent-close is an observation proxy, NOT a tradable fill. The Yahoo auto-adjusted closes in separate frozen downloads may be revised around distributions, splits and provider corrections. Do not claim total-return accuracy, causality, live execution, or strategy superiority. No fees, FX or slippage included. A prospective sample of 30+ observations is exploratory, not proof."
